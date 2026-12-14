@@ -1,0 +1,48 @@
+{
+  "updatedAt": "2026-12-14",
+  "sourceStatus": "Initial public search; Jooble API key pending",
+  "jobs": [
+    {
+      "id": "adecco-xmas-2026",
+      "title": "Camareros/as de eventos — Nochebuena y Nochevieja",
+      "company": "Adecco",
+      "cities": [
+        "Málaga",
+        "Marbella"
+      ],
+      "location": "Málaga y Marbella",
+      "category": "Hospitality",
+      "type": "Dated shifts",
+      "dates": [
+        "2026-12-24",
+        "2026-12-31"
+      ],
+      "hours": "Tarde / noche",
+      "pay": "Not stated",
+      "summary": "Hotel, catering and private event service; hospitality experience requested.",
+      "source": "Adecco",
+      "url": "https://www.adecco.com/es-es/ofertas-trabajo/camareros-as-de-eventos-malaga-y-marbella-24-12-y-31-12-malaga-malaga/59ba3763c05005d8f8a6479ca9f33a8f",
+      "checkedAt": "2026-12-14",
+      "status": "Source indexed; confirm availability"
+    },
+    {
+      "id": "randstad-xmas-3026702",
+      "title": "Camareros/as para días festivos y eventos de Navidad",
+      "company": "Randstad",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella",
+      "category": "Hospitality",
+      "type": "Temporary / extra",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "Christmas event waiting staff; prior experience requested.",
+      "source": "Randstad",
+      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camareros-as-para-d-as-festivos-y-eventos-de-navidad-3026702/",
+      "checkedAt": "2026-12-14",
+      "status": "Source indexed; confirm availability"
+    }
+  ]
+}
