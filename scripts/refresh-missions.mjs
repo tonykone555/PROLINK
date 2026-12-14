@@ -21,11 +21,11 @@ for(const city of cities)for(const keywords of queries){
       if(!title||!norm(location).includes(norm(city))||!short.test(title+' '+description+' '+String(j.type||'')))continue;
       if(!/^\d{4}-\d{2}-\d{2}$/.test(updated)||Date.now()-Date.parse(updated)>7*86400000)continue;
       let url;try{url=new URL(j.link);if(url.protocol!=='https:')continue}catch{continue}
-      const id='jooble-'+String(j.id||url.href);
+      const id='jooble-'+String(url.pathname.match(/\/jdp\/(-?\d+)/)?.[1]||url.href);
       const old=jobs.get(id);
       if(old){if(!old.cities.includes(city))old.cities.push(city);continue}
       const category=/camarer|cocina|hotel|restaur/i.test(title)?'Hospitality':/limpieza/i.test(title)?'Cleaning':/promotor|azafat|merchand/i.test(title)?'Promotion':/montaje|evento/i.test(title)?'Events':/almac|mozo|carga/i.test(title)?'Logistics':'Other';
-      jobs.set(id,{id,title,company:plain(j.company)||'Not stated',cities:[city],location,category,type:'Short-term lead · confirm duration',dates:[],hours:'Confirm with employer',pay:plain(j.salary)||'Not stated',summary:description.slice(0,180),source:'Jooble',url:url.href,checkedAt:today,updated,status:'Availability and shift date to confirm'});
+      jobs.set(id,{id,title,company:plain(j.company)||'Not stated',cities:[city],location,category,type:'Short-term lead · confirm duration',dates:[],hours:'Confirm with employer',pay:plain(j.salary)||'Not stated',summary:description.slice(0,180),description:description.slice(0,1200),sourceType:plain(j.type),source:'Jooble',url:url.href,checkedAt:today,updated,status:'Availability and shift date to confirm'});
     }
   }catch(e){if(e.stop){console.error('Jooble authentication/quota issue; previous feed retained.');process.exit(1)}failures++}
   await new Promise(r=>setTimeout(r,250));
