@@ -38,7 +38,7 @@ async function verifiedUser(req,res,cfg){
   if(!user?.id||!user.identities?.some(i=>i.provider==='google')){clear(res);return null}
   return {token,user};
 }
-const PROFILE_FIELDS='account_type,display_name,city,languages,bio,availability,experience,skills,business_name,business_address,business_position,business_email,website';
+const PROFILE_FIELDS='account_type,display_name,city,languages,bio,availability,experience,skills,business_name,business_address,business_position,business_email,website,contact_phone,expected_pay_cents,expected_pay_basis,preferred_payment';
 const ACCOUNT_TYPES=['club','promoter','waiter'];
 function validateProfile(input){
   if(!input||typeof input!=='object')return null;
@@ -54,6 +54,14 @@ function validateProfile(input){
     p.languages=get('languages');p.availability=get('availability');p.experience=get('experience');p.skills=get('skills');
     if(!p.languages||p.languages.length>120||!['Flexible','Weekdays','Weekends','Evenings'].includes(p.availability)||!['New to the role','Under 1 year','1–2 years','3+ years',''].includes(p.experience)||p.skills.length>250)return null;
   }
+  const phone=get('contact_phone').replace(/[\s().-]/g,'').replace(/^00/,'+');
+  if(!/^\+[1-9]\d{6,14}$/.test(phone))return null;
+  p.contact_phone=phone;
+  const amount=get('expected_pay'),basis=get('expected_pay_basis'),payment=get('preferred_payment');
+  p.expected_pay_cents=null;p.expected_pay_basis=null;
+  if(amount){if(!/^\d{1,5}(?:[.,]\d{1,2})?$/.test(amount))return null;const cents=Math.round(Number(amount.replace(',','.'))*100);if(cents<0||cents>1000000||!['hour','shift',...(account_type==='promoter'?['guest']:[])].includes(basis))return null;p.expected_pay_cents=cents;p.expected_pay_basis=basis;}
+  if(!['','Bank transfer','Other / agree with employer'].includes(payment))return null;
+  p.preferred_payment=payment;
   return p;
 }
 async function readProfile(cfg,token,userId){return request(cfg,'/rest/v1/prolink_promoter_profiles?user_id=eq.'+encodeURIComponent(userId)+'&select='+PROFILE_FIELDS,{token})}
@@ -95,7 +103,7 @@ module.exports=async function handler(req,res){
     }
     if(action==='profile'&&req.method==='POST'){
       let input=req.body;if(typeof input==='string'){try{input=JSON.parse(input)}catch{return json(res,400,{error:'Invalid profile'})}}
-      const profile=validateProfile(input);if(!profile)return json(res,400,{error:'Complete the required fields for your account type.'});
+      const profile=validateProfile(input);if(!profile)return json(res,400,{error:'Complete the required fields, including a phone number with country code. Check the optional pay amount and rate.'});
       const old=await readProfile(cfg,token,user.id);if(!old.ok||!Array.isArray(old.data))return json(res,503,{error:'Could not check your profile.'});
       let p;
       if(old.data.length){if(old.data[0].account_type!==profile.account_type)return json(res,409,{error:'Your existing account type cannot be changed here.'});const {account_type,...fields}=profile;p=await request(cfg,'/rest/v1/prolink_promoter_profiles?user_id=eq.'+encodeURIComponent(user.id),{method:'PATCH',token,headers:{Prefer:'return=representation'},body:fields});}
