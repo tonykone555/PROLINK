@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '15 6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/jooble-missions.yml'
+      - 'scripts/refresh-missions.mjs'
 permissions:
   contents: write
 concurrency:
