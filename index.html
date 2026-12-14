@@ -454,4 +454,5 @@ function newMission(){let s=activeShift(),a=s?members(s):[];if(role!=='manager'|
 function createMission(e){e.preventDefault();let s=activeShift(),f=Object.fromEntries(new FormData(e.target));if(role!=='manager'||!s||!members(s).some(p=>p.id===+f.person))return;db.missions.push({...f,person:+f.person,club:s.club,id:Date.now(),status:'Scheduled'});save();closeModal();missionDate='';missionFilter='All';render();toast('Mission assigned')}
 function missionStatus(id,status){let s=activeShift(),m=db.missions.find(m=>m.id===id&&m.club===s?.club);if(!m||role==='door'||(isWorker()&&(m.person!==workerId()||!((m.status==='Scheduled'&&status==='Active')||(m.status==='Active'&&status==='Completed')))))return;m.status=status;save();render()}
 
-recoverTapCallback();render();hydrateClubMedia();</script></body></html>
+function applyDiscoveryEntry(){try{const mode=new URL(window.location.href).searchParams.get('discover');if(['clubs','jobs'].includes(mode)){page='Promoters';discoverMode=mode;query='';clubQuery='';clubIndex=0;flippedClub=''}}catch{}}
+applyDiscoveryEntry();recoverTapCallback();render();hydrateClubMedia();</script></body></html>
