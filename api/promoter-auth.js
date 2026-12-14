@@ -1,4 +1,4 @@
-// Promoter-only account API. No demo roles are trusted for authentication.
+// Account onboarding API. Account type is a requested profile type, never a grant of venue privileges.
 const crypto = require('node:crypto');
 const ORIGIN='https://prolink-ynot7.vercel.app';
 const HOME=ORIGIN+'/promoter.html';
@@ -38,12 +38,25 @@ async function verifiedUser(req,res,cfg){
   if(!user?.id||!user.identities?.some(i=>i.provider==='google')){clear(res);return null}
   return {token,user};
 }
+const PROFILE_FIELDS='account_type,display_name,city,languages,bio,availability,experience,skills,business_name,business_address,business_position,business_email,website';
+const ACCOUNT_TYPES=['club','promoter','waiter'];
 function validateProfile(input){
   if(!input||typeof input!=='object')return null;
-  let display_name=typeof input.display_name==='string'?input.display_name.trim():'',city=input.city,languages=typeof input.languages==='string'?input.languages.trim():'',bio=typeof input.bio==='string'?input.bio.trim():'',availability=input.availability;
-  if(!display_name||display_name.length>80||!CITIES.includes(city)||!languages||languages.length>120||bio.length>500||!['Flexible','Weekdays','Weekends','Evenings'].includes(availability))return null;
-  return {display_name,city,languages,bio,availability,updated_at:new Date().toISOString()};
+  const get=(k)=>typeof input[k]==='string'?input[k].trim():'';
+  const account_type=get('account_type'),display_name=get('display_name'),city=get('city'),bio=get('bio');
+  if(!ACCOUNT_TYPES.includes(account_type)||!display_name||display_name.length>80||!CITIES.includes(city)||bio.length>500)return null;
+  let p={account_type,display_name,city,bio,languages:null,availability:null,experience:'',skills:'',business_name:'',business_address:'',business_position:'',business_email:'',website:'',updated_at:new Date().toISOString()};
+  if(account_type==='club'){
+    for(const k of ['business_name','business_address','business_position','business_email','website'])p[k]=get(k);
+    if(!p.business_name||p.business_name.length>120||!p.business_address||p.business_address.length>220||!['Owner','General manager','Venue manager','Hiring representative'].includes(p.business_position)||p.business_email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.business_email)||p.website.length>300)return null;
+    if(p.website){try{let u=new URL(p.website);if(u.protocol!=='https:'||u.username||u.password)return null;p.website=u.href}catch{return null}}
+  }else{
+    p.languages=get('languages');p.availability=get('availability');p.experience=get('experience');p.skills=get('skills');
+    if(!p.languages||p.languages.length>120||!['Flexible','Weekdays','Weekends','Evenings'].includes(p.availability)||!['New to the role','Under 1 year','1–2 years','3+ years',''].includes(p.experience)||p.skills.length>250)return null;
+  }
+  return p;
 }
+async function readProfile(cfg,token,userId){return request(cfg,'/rest/v1/prolink_promoter_profiles?user_id=eq.'+encodeURIComponent(userId)+'&select='+PROFILE_FIELDS,{token})}
 module.exports=async function handler(req,res){
   res.setHeader('Cache-Control','private, no-store');res.setHeader('Referrer-Policy','no-referrer');res.setHeader('X-Content-Type-Options','nosniff');
   const action=String(req.query.action||'session'),cfg=config();
@@ -76,15 +89,18 @@ module.exports=async function handler(req,res){
     if(!auth){if(action==='session'&&req.method==='GET'){const enabled=await googleEnabled(cfg);return json(res,200,{configured:enabled,googleEnabled:enabled,authenticated:false,setup:enabled?'ready':'google_provider_disabled'})}return json(res,401,{authenticated:false})}
     const {user,token}=auth;
     if(action==='session'&&req.method==='GET'){
-      const p=await request(cfg,'/rest/v1/prolink_promoter_profiles?user_id=eq.'+encodeURIComponent(user.id)+'&select=display_name,city,languages,bio,availability',{token});
+      const p=await readProfile(cfg,token,user.id);
       if(!p.ok)return json(res,503,{configured:true,authenticated:true,error:'Profile database is not ready.'});
       return json(res,200,{configured:true,authenticated:true,account:{email:user.email||'',name:String(user.user_metadata?.full_name||user.user_metadata?.name||'').slice(0,80)},profile:p.data?.[0]||null});
     }
     if(action==='profile'&&req.method==='POST'){
       let input=req.body;if(typeof input==='string'){try{input=JSON.parse(input)}catch{return json(res,400,{error:'Invalid profile'})}}
-      const profile=validateProfile(input);if(!profile)return json(res,400,{error:'Check your name, city, languages and availability.'});
-      const p=await request(cfg,'/rest/v1/prolink_promoter_profiles?on_conflict=user_id',{method:'POST',token,headers:{Prefer:'resolution=merge-duplicates,return=representation'},body:{...profile,user_id:user.id}});
-      if(!p.ok)return json(res,503,{error:'Could not save your profile. Database setup may be incomplete.'});
+      const profile=validateProfile(input);if(!profile)return json(res,400,{error:'Complete the required fields for your account type.'});
+      const old=await readProfile(cfg,token,user.id);if(!old.ok||!Array.isArray(old.data))return json(res,503,{error:'Could not check your profile.'});
+      let p;
+      if(old.data.length){if(old.data[0].account_type!==profile.account_type)return json(res,409,{error:'Your existing account type cannot be changed here.'});const {account_type,...fields}=profile;p=await request(cfg,'/rest/v1/prolink_promoter_profiles?user_id=eq.'+encodeURIComponent(user.id),{method:'PATCH',token,headers:{Prefer:'return=representation'},body:fields});}
+      else{p=await request(cfg,'/rest/v1/prolink_promoter_profiles',{method:'POST',token,headers:{Prefer:'return=representation'},body:{...profile,user_id:user.id}});}
+      if(!p.ok||!Array.isArray(p.data)||p.data.length!==1)return json(res,503,{error:'Could not save your profile. Please retry.'});
       return json(res,200,{ok:true,profile});
     }
     return json(res,405,{error:'Method not allowed'});
