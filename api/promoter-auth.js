@@ -2,7 +2,7 @@
 const crypto = require('node:crypto');
 const ORIGIN='https://prolink-ynot7.vercel.app';
 const HOME=ORIGIN+'/promoter.html';
-const CALLBACK=ORIGIN+'/api/promoter-auth?action=callback';
+const CALLBACK=ORIGIN+'/api/promoter-callback';
 const ACCESS='__Host-pl_access', REFRESH='__Host-pl_refresh', VERIFIER='__Host-pl_verifier';
 const CITIES=['Málaga','Marbella','Fuengirola','Torremolinos','Benalmádena','Estepona'];
 function config(){
@@ -25,6 +25,7 @@ async function request(cfg,path,opts={}){
   return {status:r.status,ok:r.ok,data};
 }
 function storeSession(res,data){if(!data?.access_token||!data?.refresh_token)throw Error('Missing session');setCookies(res,cookie(ACCESS,data.access_token,Math.max(60,Math.min(86400,Number(data.expires_in)||3600))),cookie(REFRESH,data.refresh_token,60*60*24*30))}
+async function googleEnabled(cfg){const r=await request(cfg,'/auth/v1/settings');if(!r.ok)throw Error('Authentication settings unavailable');return r.data?.external?.google===true}
 async function verifiedUser(req,res,cfg){
   let c=readCookies(req),token=c[ACCESS],u=token?await request(cfg,'/auth/v1/user',{token}):{status:401,ok:false};
   if(!u.ok&&[401,403].includes(u.status)&&c[REFRESH]){
@@ -51,6 +52,7 @@ module.exports=async function handler(req,res){
   if(!cfg){if(action==='start'||action==='callback')return redirect(res,HOME+'?status=setup');return json(res,503,{configured:false,error:'Google sign-in is not configured yet.'})}
   try{
     if(action==='start'&&req.method==='GET'){
+      if(!await googleEnabled(cfg))return redirect(res,HOME+'?status=setup');
       const verifier=crypto.randomBytes(48).toString('base64url'),challenge=crypto.createHash('sha256').update(verifier).digest('base64url');
       setCookies(res,cookie(VERIFIER,verifier,600));
       const params=new URLSearchParams({provider:'google',redirect_to:CALLBACK,code_challenge:challenge,code_challenge_method:'s256',scopes:'email profile'});
@@ -71,7 +73,7 @@ module.exports=async function handler(req,res){
     }
     if(action!=='session'&&action!=='profile')return json(res,404,{error:'Not found'});
     const auth=await verifiedUser(req,res,cfg);
-    if(!auth)return json(res,action==='session'?200:401,{configured:true,authenticated:false});
+    if(!auth){if(action==='session'&&req.method==='GET'){const enabled=await googleEnabled(cfg);return json(res,200,{configured:enabled,googleEnabled:enabled,authenticated:false,setup:enabled?'ready':'google_provider_disabled'})}return json(res,401,{authenticated:false})}
     const {user,token}=auth;
     if(action==='session'&&req.method==='GET'){
       const p=await request(cfg,'/rest/v1/prolink_promoter_profiles?user_id=eq.'+encodeURIComponent(user.id)+'&select=display_name,city,languages,bio,availability',{token});
