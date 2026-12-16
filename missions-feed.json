@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-15",
-  "sourceStatus": "Curated original recruiter postings; vacancy availability must be confirmed. Jooble API and SEPE feed not verified in this run.",
+  "updatedAt": "2026-12-16",
+  "sourceStatus": "Public recruiter postings checked; remaining vacancies subject to confirmation. Randstad NYE listing still in current directory; detail URL could not be reopened. Jooble API and SEPE RSS not verified.",
   "jobs": [
+    {
+      "id": "randstad-3031156",
+      "title": "Camarero/a de pisos",
+      "company": "Randstad",
+      "cities": [
+        "Fuengirola"
+      ],
+      "location": "Fuengirola",
+      "category": "Cleaning",
+      "type": "Immediate start / duration unconfirmed",
+      "dates": [],
+      "hours": "Morning until 15:00",
+      "pay": "€11–13/h",
+      "summary": "Hotel room cleaning; immediate availability requested. Contract duration unspecified. Applications close 14 January 2027.",
+      "source": "Randstad",
+      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camarero-a-pisos-3031156/",
+      "checkedAt": "2026-12-16",
+      "status": "Original posting indexed; confirm remaining vacancies"
+    },
     {
       "id": "adecco-xmas-2026",
       "title": "Camareros/as de eventos — Nochebuena y Nochevieja",
@@ -22,7 +41,7 @@
       "summary": "Hotel, catering and private event service; hospitality experience requested.",
       "source": "Adecco",
       "url": "https://www.adecco.com/es-es/ofertas-trabajo/jobid/59ba3763c05005d8f8a6479ca9f33a8f%26id_origen%3D123",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "status": "Original posting indexed; confirm remaining vacancies"
     },
     {
@@ -41,7 +60,7 @@
       "summary": "Christmas event waiting staff; prior experience requested.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camareros-as-dias-festivos-y-eventos-navidad-3026702/",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "status": "Original posting indexed; confirm remaining vacancies"
     },
     {
@@ -65,7 +84,7 @@
       "summary": "Food tasting campaign. Confirm required availability and eligibility with Manpower.",
       "source": "Manpower",
       "url": "https://www.manpower.es/es/empleos/alimentacin-y-bebidas/promotora-eci-malaga-bahia/768416",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "status": "Original posting indexed; confirm remaining vacancies"
     },
     {
@@ -84,7 +103,7 @@
       "summary": "Christmas event waiting staff. Check shift dates and requirements with Randstad.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camareros-as-dias-festivos-y-eventos-navidad-3026699/",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "status": "Original posting indexed; confirm remaining vacancies"
     },
     {
@@ -106,7 +125,7 @@
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camareros-as-nochevieja-31-12-3027148/",
       "checkedAt": "2026-12-15",
-      "status": "Original posting indexed; confirm remaining vacancies"
+      "status": "Still listed in Randstad directory on 16 December; detail URL not reverified; confirm availability."
     }
   ]
 }
