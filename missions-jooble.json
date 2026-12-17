@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "sourceStatus": "Jooble API refresh completed",
   "jobs": [
     {
@@ -20,7 +20,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3321781661619145901",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -42,8 +42,8 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/7047653793551368989",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-15",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -64,7 +64,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/7016920741787706055",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-13",
       "status": "Availability and shift date to confirm"
     },
@@ -86,8 +86,30 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-5348649067488087624",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-15",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-143674636574696402",
+      "title": "AYUDANTES DE COCINA EXTRA PARA EVENTOS",
+      "company": "NUESTRO PORTAL DE EMPLEO",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Hospitality",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Ayudante de Cocina – Extras para Eventos Ubicación Málaga y provincia, según ubicación... ...el equipo de cocina en la preparación, montaje y servicio. Buscamos personas dinámic",
+      "description": "...Ayudante de Cocina – Extras para Eventos Ubicación Málaga y provincia, según ubicación... ...el equipo de cocina en la preparación, montaje y servicio. Buscamos personas dinámicas... ...disponibilidad para trabajar de forma puntual , especialmente en fines de semana y días...",
+      "sourceType": "Temporal",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/143674636574696402",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -108,30 +130,8 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7357026781539580055",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-16",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-4947896306782999974",
-      "title": "Peluquería a domicilio para persona mayor con discapacidad en Barbaleda",
-      "company": "Cronoshare.com",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "Hay que llamarla primero y que la interesada concrete. ~ Tipo de evento para el que se necesita el servicio No es para un evento especial ~ Nº de personas para el servicio 1 ~ Géne",
-      "description": "Hay que llamarla primero y que la interesada concrete. ~ Tipo de evento para el que se necesita el servicio No es para un evento especial ~ Nº de personas para el servicio 1 ~ Género del cliente Femenino ~ Perfil del cliente(s) Persona mayor con discapacidad...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/4947896306782999974",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-15",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -152,8 +152,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5857214672331359905",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-12",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -174,8 +174,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-2696156628281150681",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-12",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -196,7 +196,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7514005112711010083",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -218,30 +218,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/224734350640857957",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-14",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--4612238640928444684",
-      "title": "Promotor/a de Flyers — Acción Promocional en Tiendas (3h)",
-      "company": "Articultura",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "30 €/día",
-      "summary": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre",
-      "description": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre de 2026, de 10:30 a 13:30, con salario bruto de 30 € por acción. Se valorará experiencia...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-4612238640928444684",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-13",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -262,7 +240,29 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2360145594266544836",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-13",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--4612238640928444684",
+      "title": "Promotor/a de Flyers — Acción Promocional en Tiendas (3h)",
+      "company": "Articultura",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "30 €/día",
+      "summary": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre",
+      "description": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre de 2026, de 10:30 a 13:30, con salario bruto de 30 € por acción. Se valorará experiencia...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-4612238640928444684",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-13",
       "status": "Availability and shift date to confirm"
     },
@@ -284,7 +284,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-1130156048523864445",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-14",
       "status": "Availability and shift date to confirm"
     },
@@ -306,29 +306,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6003093440430842782",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-11",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-8937458688192586564",
-      "title": "Vendedor/a 16h Eastpak - Málaga (Campaña Navdiad)",
-      "company": "Eastpak",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...consecución de objetivos comerciales, recepción de mercancía, gestión de almacén y visual. Ofrecemos contrato temporal para la campaña de Navidad (15/12 – 17/01) a 16h/semanales",
-      "description": "...consecución de objetivos comerciales, recepción de mercancía, gestión de almacén y visual. Ofrecemos contrato temporal para la campaña de Navidad (15/12 – 17/01) a 16h/semanales. REQUISITOS: – Dos años de experiencia en venta de moda. – Orientación al...",
-      "sourceType": "Temporal",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/8937458688192586564",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-11",
       "status": "Availability and shift date to confirm"
     },
@@ -350,36 +328,14 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2262103991734875277",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-15",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-7104992704412324031",
-      "title": "PROMOTOR/A DEGUSTACIÓN - MÁLAGA 23 y 24 de DICIEMBRE",
-      "company": "Staff Global Group",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "9.47 €/hora",
-      "summary": "...oferta es para ti! En Staff Global Group, estamos buscando un/a promotor/ a que quiera formar parte de nuestro equipo. Si disfrutas... ...trabajar con Staff Global Group? No sol",
-      "description": "...oferta es para ti! En Staff Global Group, estamos buscando un/a promotor/ a que quiera formar parte de nuestro equipo. Si disfrutas... ...trabajar con Staff Global Group? No solo formarás parte de esta campaña, sino que tendrás la oportunidad de participar en futuros...",
-      "sourceType": "Completa",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/7104992704412324031",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-10",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-2121314513328895274",
-      "title": "Consejero/a de belleza Campaña de Navidad Marbella",
-      "company": "Sephora",
+      "id": "jooble-8937458688192586564",
+      "title": "Vendedor/a 16h Eastpak - Málaga (Campaña Navdiad)",
+      "company": "Eastpak",
       "cities": [
         "Málaga"
       ],
@@ -389,35 +345,35 @@
       "dates": [],
       "hours": "Confirm with employer",
       "pay": "Not stated",
-      "summary": "...empresa en constante renovación y expansión, en la que no te faltarán retos! ~ Ambiente divertido y de aprendizaje constante. ~¡Una campaña de navidad mágica! ~ Orientación al c",
-      "description": "...empresa en constante renovación y expansión, en la que no te faltarán retos! ~ Ambiente divertido y de aprendizaje constante. ~¡Una campaña de navidad mágica! ~ Orientación al cliente. Aquí encontrarás: Una comunidad en la que se valora la autenticidad, y donde...",
-      "sourceType": "",
+      "summary": "...consecución de objetivos comerciales, recepción de mercancía, gestión de almacén y visual. Ofrecemos contrato temporal para la campaña de Navidad (15/12 – 17/01) a 16h/semanales",
+      "description": "...consecución de objetivos comerciales, recepción de mercancía, gestión de almacén y visual. Ofrecemos contrato temporal para la campaña de Navidad (15/12 – 17/01) a 16h/semanales. REQUISITOS: – Dos años de experiencia en venta de moda. – Orientación al...",
+      "sourceType": "Temporal",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/2121314513328895274",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-16",
+      "url": "https://es.jooble.org/jdp/8937458688192586564",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-11",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--8424792404714638348",
-      "title": "Mozo/a almacén - Turno tarde/noche",
-      "company": "Grupo Crit",
+      "id": "jooble--2245463939305539895",
+      "title": "Promotores Málaga 7 de enero 2027",
+      "company": "Tecout",
       "cities": [
         "Málaga"
       ],
       "location": "Málaga",
-      "category": "Logistics",
+      "category": "Promotion",
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "de 17400 a 17997 €/año",
-      "summary": "Desde Grupo Crit estamos buscando perfiles de mozo/a de almacén que sean personas organizadas y que tengan ganas de involucrarse con la empresa... ...de 40h semanales con duración ",
-      "description": "Desde Grupo Crit estamos buscando perfiles de mozo/a de almacén que sean personas organizadas y que tengan ganas de involucrarse con la empresa... ...de 40h semanales con duración determinada prorrogable. - Dias de trabajo ; de domingo a jueves. - Horario; domingo 20.00 a...",
-      "sourceType": "Temporal",
+      "pay": "Not stated",
+      "summary": "¡Hola! ¿Estás listo para un plan diferente y divertidísimo? ¡Te estamos buscando a ti! En Tecout necesitamos incorporar a 2 personas con muchas ganas de pasarlo bien para una acció",
+      "description": "¡Hola! ¿Estás listo para un plan diferente y divertidísimo? ¡Te estamos buscando a ti! En Tecout necesitamos incorporar a 2 personas con muchas ganas de pasarlo bien para una acción promocional única en MÁLAGA. ¿Cuándo es el evento? El próximo 7 de enero. ¡Empezamos el...",
+      "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-8424792404714638348",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-10",
+      "url": "https://es.jooble.org/jdp/-2245463939305539895",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -438,30 +394,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-467266193619258766",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-12",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-https://es.jooble.org/desc/-8032868209280610829",
-      "title": "AYUDANTE DE CAMARERO/A HOTEL * #",
-      "company": "Not stated",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Hospitality",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...de los mismos al finalizar. • Colaborar en la preparación y montaje mesas para el servicio según el manual y los protocolos establecidos... ...de los mismos. • Colaborar en la p",
-      "description": "...de los mismos al finalizar. • Colaborar en la preparación y montaje mesas para el servicio según el manual y los protocolos establecidos... ...de los mismos. • Colaborar en la preparación y montaje de eventos especiales, en coordinación con el responsable. • Dispensar...",
-      "sourceType": "Completa",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/desc/-8032868209280610829",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-16",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -482,7 +416,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8516234245340317326",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-15",
       "status": "Availability and shift date to confirm"
     },
@@ -504,8 +438,30 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4718380582711258528",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-14",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--1555764065571056489",
+      "title": "PROMOTOR/A PARA CAMPAÑA DE BATERIAS E MARBELLA",
+      "company": "SIGLO XXI AZAFATAS",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "72 €/día",
+      "summary": "Desde SIGLO21 buscamos un/a promotor/ a dinámico/a y con buena actitud para formar parte de... ...2026. 🕔 Horario: De 17:00 a 21:00 h (ambos días) . 💰 Salario: 72 € brutos por lo",
+      "description": "Desde SIGLO21 buscamos un/a promotor/ a dinámico/a y con buena actitud para formar parte de... ...2026. 🕔 Horario: De 17:00 a 21:00 h (ambos días) . 💰 Salario: 72 € brutos por los dos... ...ambas fechas y te interesa formar parte de la campaña, ¡queremos conocerte! ¡Te esperamos! 🔋",
+      "sourceType": "Parcial",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-1555764065571056489",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -526,7 +482,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-1845784500215192229",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-14",
       "status": "Availability and shift date to confirm"
     },
@@ -548,14 +504,14 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-5390010157788651784",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-14",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-9159578268480331570",
-      "title": "Consejero/a de belleza Campaña de Navidad Marbella",
-      "company": "Sephora",
+      "id": "jooble-3990307506398308046",
+      "title": "Animadores/as infantiles",
+      "company": "Deportae",
       "cities": [
         "Marbella"
       ],
@@ -565,19 +521,19 @@
       "dates": [],
       "hours": "Confirm with employer",
       "pay": "Not stated",
-      "summary": "...empresa en constante renovación y expansión, en la que no te faltarán retos! ~ Ambiente divertido y de aprendizaje constante. ~¡Una campaña de navidad mágica! ~ Orientación al c",
-      "description": "...empresa en constante renovación y expansión, en la que no te faltarán retos! ~ Ambiente divertido y de aprendizaje constante. ~¡Una campaña de navidad mágica! ~ Orientación al cliente. Aquí encontrarás: Una comunidad en la que se valora la autenticidad, y donde...",
-      "sourceType": "",
+      "summary": "¡BUSCAMOS ANIMADORES/AS INFANTILES PARA LA CAMPAÑA DE NAVIDAD! ¿Te apasiona trabajar con niños y disfrutas creando momentos divertidos y especiales? ¡Esta oportunidad es para ti! E",
+      "description": "¡BUSCAMOS ANIMADORES/AS INFANTILES PARA LA CAMPAÑA DE NAVIDAD! ¿Te apasiona trabajar con niños y disfrutas creando momentos divertidos y especiales? ¡Esta oportunidad es para ti! Estamos seleccionando animadores/as infantiles para formar parte de nuestro equipo durante...",
+      "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/9159578268480331570",
-      "checkedAt": "2026-12-16",
+      "url": "https://es.jooble.org/jdp/3990307506398308046",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--7480702748845632217",
-      "title": "DEPENDIENTE/A MODA DEPORTIVA - REFUERZO",
-      "company": "Staff Global Group",
+      "id": "jooble--3327374941041944408",
+      "title": "Audioprotesista Marbella (sustitución por maternidad)",
+      "company": "Amplifon",
       "cities": [
         "Marbella"
       ],
@@ -586,36 +542,14 @@
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "12 €/hora",
-      "summary": "...de diciembre al 10 de enero. Salario: 9,90€ bruto/hora. Días y horarios: Diciembre 2026: Sábado 19: de 16:00 a 22:00.... ...trabajar con Staff Global Group? No solo formarás par",
-      "description": "...de diciembre al 10 de enero. Salario: 9,90€ bruto/hora. Días y horarios: Diciembre 2026: Sábado 19: de 16:00 a 22:00.... ...trabajar con Staff Global Group? No solo formarás parte de esta campaña, sino que tendrás la oportunidad de participar en futuros...",
-      "sourceType": "Parcial",
+      "pay": "Not stated",
+      "summary": "...pueda redescubrir los sonidos - Compaginar la vida familiar es importante para nosotros y por eso tendrás horarios especiales en días señalados de Navidad - Tu cumpleaños es un ",
+      "description": "...pueda redescubrir los sonidos - Compaginar la vida familiar es importante para nosotros y por eso tendrás horarios especiales en días señalados de Navidad - Tu cumpleaños es un día especial y sabemos que te gusta celebrarlo por eso te ofrecemos el día libre por tu...",
+      "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-7480702748845632217",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-14",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--4190819195761207359",
-      "title": "Mantenimiento polivalente - Autopista (H/M)",
-      "company": "Grupo Crit",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "de 24000 a 27000 €/año",
-      "summary": "Desde Grupo Crit buscamos personal para una posición de mantenimiento polivalente en zonas viales que se pueda incorporar a trabajar en una importante empresa estatal ubicada en Ma",
-      "description": "Desde Grupo Crit buscamos personal para una posición de mantenimiento polivalente en zonas viales que se pueda incorporar a trabajar en una importante empresa estatal ubicada en Marbella. Si tienes experiencia en mantenimiento de edificios o como técnico de mantenimiento...",
-      "sourceType": "Temporal",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-4190819195761207359",
-      "checkedAt": "2026-12-16",
-      "updated": "2026-12-15",
+      "url": "https://es.jooble.org/jdp/-3327374941041944408",
+      "checkedAt": "2026-12-17",
+      "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -636,7 +570,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3458155031153148871",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-11",
       "status": "Availability and shift date to confirm"
     },
@@ -658,7 +592,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2808709705913074918",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "updated": "2026-12-14",
       "status": "Availability and shift date to confirm"
     }
