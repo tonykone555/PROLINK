@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18",
-  "sourceStatus": "Public recruiter postings and directories checked 18 December. Two retained detail pages and two new indexed detail pages could not be reopened; availability subject to recruiter confirmation. Conflicting Ronda/Marbella location excluded. Jooble authorization and SEPE RSS not verified; separate feed untouched.",
+  "updatedAt": "2026-12-19",
+  "sourceStatus": "Public recruiter postings and directories checked 19 December. Four prior entries removed because current availability could not be reverified, not confirmed expired. Two retained entries supported by current directories only. Jooble authorization and SEPE RSS not verified; separate API feed untouched.",
   "jobs": [
     {
       "id": "randstad-3031156",
@@ -11,15 +11,15 @@
       ],
       "location": "Fuengirola",
       "category": "Cleaning",
-      "type": "Immediate start / duration unconfirmed",
+      "type": "Fijo-discontinuo / immediate availability",
       "dates": [],
       "hours": "Morning until 15:00",
       "pay": "€11–13/h",
-      "summary": "Hotel room cleaning; immediate availability requested. Contract duration unspecified. Applications close 14 January 2027.",
+      "summary": "Hotel housekeeping; fixed-discontinuous contract, duration unspecified. Applications close 14 January 2027.",
       "source": "Randstad",
-      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camarero-a-pisos-3031156/",
-      "checkedAt": "2026-12-18",
-      "status": "Listed in current recruiter directory; detail page inaccessible; confirm availability"
+      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camarero-pisos-3031156/",
+      "checkedAt": "2026-12-19",
+      "status": "Public original posting checked; confirm remaining vacancies"
     },
     {
       "id": "adecco-xmas-2026",
@@ -40,8 +40,8 @@
       "pay": "Collective agreement + holiday supplement",
       "summary": "Hotel, catering and private event service; hospitality experience requested.",
       "source": "Adecco",
-      "url": "https://www.adecco.com/es-es/ofertas-trabajo/jobid/59ba3763c05005d8f8a6479ca9f33a8f%26id_origen%3D123",
-      "checkedAt": "2026-12-18",
+      "url": "https://www.adecco.com/es-es/ofertas-trabajo/camareros-as-de-eventos-malaga-y-marbella-24-12-y-31-12-malaga-malaga/59ba3763c05005d8f8a6479ca9f33a8f",
+      "checkedAt": "2026-12-19",
       "status": "Public original posting checked; confirm remaining vacancies"
     },
     {
@@ -60,7 +60,7 @@
       "summary": "Christmas event waiting staff; prior experience requested. Applications close 26 December.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camareros-as-para-d-as-festivos-y-eventos-de-navidad-3026702/",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "Public original posting checked; confirm remaining vacancies"
     },
     {
@@ -79,7 +79,7 @@
       "summary": "Christmas event waiting staff. Check shift dates and requirements with Randstad. Applications close 26 December.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camareros-as-dias-festivos-y-eventos-navidad-3026699/",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "Public original posting checked; confirm remaining vacancies"
     },
     {
@@ -100,7 +100,7 @@
       "summary": "Hotel waiting staff; application deadline 27 December. Experience and English B1 requested.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camareros-as-nochevieja-31-12-3027148/",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "Public original posting checked; confirm remaining vacancies"
     },
     {
@@ -111,8 +111,8 @@
       "location": "Marbella",
       "category": "Promotion",
       "source": "Randstad",
-      "checkedAt": "2026-12-18",
-      "status": "Listed in current recruiter directory; detail page inaccessible; confirm availability",
+      "checkedAt": "2026-12-19",
+      "status": "Current recruiter directory checked; confirm remaining vacancies",
       "id": "randstad-3028522",
       "title": "Promotor/a productos de peluquería",
       "type": "Dated campaign / fijo-discontinuo",
@@ -136,48 +136,6 @@
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-productos-peluqueria-marbella-3028522/"
     },
     {
-      "company": "Randstad",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella",
-      "category": "Promotion",
-      "source": "Randstad",
-      "checkedAt": "2026-12-18",
-      "status": "Public original posting checked; confirm remaining vacancies",
-      "id": "randstad-3029310",
-      "title": "Promotor/a cajas de experiencias Navidad",
-      "type": "Christmas campaign / fijo-discontinuo",
-      "dates": [],
-      "hours": "Morning or afternoon; confirm roster",
-      "pay": "€9–10/h gross (description; header €9.36–10)",
-      "summary": "Campaign 11 December–5 January; immediate availability and weekend flexibility requested. Applications close 4 January.",
-      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-marbella-navidad-3029310/"
-    },
-    {
-      "id": "randstad-3025553",
-      "title": "Promotor/a de alimentación",
-      "company": "Randstad",
-      "cities": [
-        "Torremolinos"
-      ],
-      "location": "Torremolinos",
-      "category": "Promotion",
-      "type": "Dated campaign",
-      "dates": [
-        "2026-12-19",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "hours": "11:30–13:30 / 18:00–21:00",
-      "pay": "€9.35/h",
-      "summary": "Food sampling campaign; applications close 23 December.",
-      "source": "Randstad",
-      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-de-alimentaci-n-m-laga-torremolinos-3025553/",
-      "checkedAt": "2026-12-18",
-      "status": "Public original posting indexed; confirm remaining vacancies"
-    },
-    {
       "id": "randstad-3031705",
       "title": "Camarera de pisos",
       "company": "Randstad",
@@ -193,45 +151,110 @@
       "summary": "Clinic room cleaning; duration unspecified; applications close 16 January.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camarera-pisos-marbella-3031705/",
-      "checkedAt": "2026-12-18",
-      "status": "Public original posting indexed; confirm remaining vacancies"
+      "checkedAt": "2026-12-19",
+      "status": "Current recruiter directory checked; confirm remaining vacancies"
     },
     {
-      "id": "randstad-3029340",
-      "title": "Promotor/a perfumería Navidad",
+      "id": "randstad-3032626",
+      "title": "Mozo/a de almacén / carga y descarga",
       "company": "Randstad",
       "cities": [
         "Málaga"
       ],
       "location": "Málaga",
-      "category": "Promotion",
-      "type": "Temporary / Christmas campaign",
+      "category": "Warehouse",
+      "type": "Single-day assignments",
       "dates": [],
-      "hours": "Part-time; confirm roster",
-      "pay": "€10.90–14.06/h",
-      "summary": "Christmas and Reyes perfume promotion; published 4 December.",
+      "hours": "4 or 8 hour shifts",
+      "pay": "€9.36–10/h",
+      "summary": "Temporary loading and warehouse cover; dates assigned by recruiter. Applications close 18 January.",
       "source": "Randstad",
-      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumeria-navidad-malaga-3029340/",
-      "checkedAt": "2026-12-18",
+      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-almacen-carga-y-descarga-dias-sueltos-3032626/",
+      "checkedAt": "2026-12-19",
       "status": "Public original posting indexed; confirm remaining vacancies"
     },
     {
-      "id": "randstad-3029628",
-      "title": "Promotor/a cajas de experiencias Navidad",
+      "id": "randstad-3032536",
+      "title": "Mozo maletero cruceros",
       "company": "Randstad",
       "cities": [
         "Málaga"
       ],
       "location": "Málaga",
+      "category": "Warehouse",
+      "type": "Dated shifts",
+      "dates": [
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "hours": "Morning / early morning",
+      "pay": "€9–10/h (listing header)",
+      "summary": "Cruise luggage handling at Málaga port; experience requested. Applications close 18 January.",
+      "source": "Randstad",
+      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-maletero-cruceros-3032536/",
+      "checkedAt": "2026-12-19",
+      "status": "Public original posting indexed; confirm remaining vacancies"
+    },
+    {
+      "id": "randstad-3032584",
+      "title": "Promotor/a de alimentación",
+      "company": "Randstad",
+      "cities": [
+        "Fuengirola"
+      ],
+      "location": "Fuengirola",
       "category": "Promotion",
-      "type": "Christmas campaign / fijo-discontinuo",
+      "type": "Dated campaign",
+      "dates": [
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "hours": "11:30–13:30 / 18:00–21:00",
+      "pay": "€9.35/h gross",
+      "summary": "Food promotion campaign ends 23 December; remaining assignments subject to confirmation.",
+      "source": "Randstad",
+      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-alimentacion-fuengirola-3032584/",
+      "checkedAt": "2026-12-19",
+      "status": "Public original posting indexed; confirm remaining vacancies"
+    },
+    {
+      "id": "adecco-7427b9d7967dcf78b11ff4f0a01a02fe",
+      "title": "Mozo/a logístico/a",
+      "company": "Adecco",
+      "cities": [
+        "Estepona"
+      ],
+      "location": "Estepona",
+      "category": "Warehouse",
+      "type": "Temporary / immediate availability",
       "dates": [],
       "hours": "Part-time; confirm roster",
-      "pay": "€9–10/h",
-      "summary": "Gift experience promotion; published 7 December.",
-      "source": "Randstad",
-      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-malaga-navidad-3029628/",
-      "checkedAt": "2026-12-18",
+      "pay": "Not specified",
+      "summary": "Warehouse handling and order preparation; own vehicle and experience requested. Duration unspecified.",
+      "source": "Adecco",
+      "url": "https://www.adecco.com/es-es/ofertas-trabajo/mozo-a-logistico-a-estepona-estepona-malaga/7427b9d7967dcf78b11ff4f0a01a02fe",
+      "checkedAt": "2026-12-19",
+      "status": "Public original posting indexed; confirm remaining vacancies"
+    },
+    {
+      "id": "adecco-49952816454d84ee0bf83ef0c142db8a",
+      "title": "Cocinero/a hotel 5*",
+      "company": "Adecco",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Hospitality",
+      "type": "Extra / single-day assignments",
+      "dates": [],
+      "hours": "Part-time; as needed",
+      "pay": "Collective agreement",
+      "summary": "December hotel kitchen cover; fixed-discontinuous contract offered, experience required.",
+      "source": "Adecco",
+      "url": "https://www.adecco.com/es-es/ofertas-trabajo/jobid/49952816454d84ee0bf83ef0c142db8a%26id_origen%3D123",
+      "checkedAt": "2026-12-19",
       "status": "Public original posting indexed; confirm remaining vacancies"
     }
   ]
