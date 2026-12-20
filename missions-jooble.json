@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "sourceStatus": "Jooble API refresh completed",
   "jobs": [
     {
@@ -20,7 +20,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3321781661619145901",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -42,30 +42,30 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/7047653793551368989",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--6300617844784855160",
-      "title": "Limpieza para vivienda turística de 2 habitaciones",
-      "company": "Cronoshare.com",
+      "id": "jooble--5348649067488087624",
+      "title": "CAMARERO/A SALA EVENTOS (H/M/D) HOTEL ILUNION MÁLAGA",
+      "company": "Job&Talent",
       "cities": [
         "Málaga"
       ],
       "location": "Málaga",
-      "category": "Cleaning",
+      "category": "Hospitality",
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...semana ~ Nº de habitaciones 2 ~ Nº de cuartos de baño 2 ~ Perfil del profesional de limpieza Autónomo ~¿Se necesitan servicios extra de gestión de la vivienda turística? No nece",
-      "description": "...semana ~ Nº de habitaciones 2 ~ Nº de cuartos de baño 2 ~ Perfil del profesional de limpieza Autónomo ~¿Se necesitan servicios extra de gestión de la vivienda turística? No necesito otros servicios de gestión turística o alquiler ~¿Se necesitan servicios extra de...",
+      "pay": "de 1700 a 1800 €/mensuales",
+      "summary": "... CAMARERO/ A SALA EVENTOS (H/M/D) HOTEL ILUNION MÁLAGA - Málaga En Clara, estamos seleccionando un/a Camarero/a de Sala para Eventos para unirse al equipo de un destacado hotel ",
+      "description": "... CAMARERO/ A SALA EVENTOS (H/M/D) HOTEL ILUNION MÁLAGA - Málaga En Clara, estamos seleccionando un/a Camarero/a de Sala para Eventos para unirse al equipo de un destacado hotel en Málaga. Esta cadena hotelera destaca por su propósito social único, combinando la excelencia...",
       "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-6300617844784855160",
-      "checkedAt": "2026-12-19",
-      "updated": "2026-12-17",
+      "url": "https://es.jooble.org/jdp/-5348649067488087624",
+      "checkedAt": "2026-12-20",
+      "updated": "2026-12-15",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -86,30 +86,8 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/143674636574696402",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-17",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--5348649067488087624",
-      "title": "CAMARERO/A SALA EVENTOS (H/M/D) HOTEL ILUNION MÁLAGA",
-      "company": "Job&Talent",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Hospitality",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "de 1700 a 1800 €/mensuales",
-      "summary": "...CAMARERO/A SALA EVENTOS (H/M/D) HOTEL ILUNION MÁLAGA - Málaga En Clara, estamos seleccionando... ...inmediata y para trabajar en eventos puntuales de lunes a domingo. Experienci",
-      "description": "...CAMARERO/A SALA EVENTOS (H/M/D) HOTEL ILUNION MÁLAGA - Málaga En Clara, estamos seleccionando... ...inmediata y para trabajar en eventos puntuales de lunes a domingo. Experiencia... ...vinos, licores y cafés. Realización del montaje y mise en place de la sala para banquetes...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-5348649067488087624",
-      "checkedAt": "2026-12-19",
-      "updated": "2026-12-15",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -130,7 +108,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-326661119267671041",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-18",
       "status": "Availability and shift date to confirm"
     },
@@ -152,7 +130,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7357026781539580055",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -174,7 +152,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5857214672331359905",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
@@ -196,7 +174,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7514005112711010083",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -218,52 +196,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-2696156628281150681",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-17",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--3526988485902287320",
-      "title": "PROMOTOR/A DE NAVIDAD MALAGA Y MARBELLA",
-      "company": "Agencia Prodereg",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "Desde Agencia Prodereg buscamos 2 promotores/ as de ventas para una campaña de Navidad de una conocida marca de papelería y regalo, en tiendas de grandes cadenas de Málaga y Marbel",
-      "description": "Desde Agencia Prodereg buscamos 2 promotores/ as de ventas para una campaña de Navidad de una conocida marca de papelería y regalo, en tiendas de grandes cadenas de Málaga y Marbella 🎄 📍 Zona de trabajo: Málaga capital y Marbella. Una persona por centro. Fechas y horario...",
-      "sourceType": "Completa",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-3526988485902287320",
-      "checkedAt": "2026-12-19",
-      "updated": "2026-12-14",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-2360145594266544836",
-      "title": "Promotores/as reparto de flyers Malaga 21 noviembre",
-      "company": "ART I CULTURA",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "30 €/día",
-      "summary": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los cliente",
-      "description": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los clientes y dar visibilidad a una campaña promocional. Fecha: 21 de noviembre de 2026 Horario: De...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/2360145594266544836",
-      "checkedAt": "2026-12-19",
-      "updated": "2026-12-18",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -284,8 +218,52 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4612238640928444684",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-18",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-2360145594266544836",
+      "title": "Promotores/as reparto de flyers Malaga 21 noviembre",
+      "company": "ART I CULTURA",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "30 €/día",
+      "summary": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los cliente",
+      "description": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los clientes y dar visibilidad a una campaña promocional. Fecha: 21 de noviembre de 2026 Horario: De...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/2360145594266544836",
+      "checkedAt": "2026-12-20",
+      "updated": "2026-12-18",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--1130156048523864445",
+      "title": "PROMOTOR/A DE NAVIDAD MALAGA Y MARBELLA",
+      "company": "Agencia Prodereg",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "9 - 12 €/hora",
+      "summary": "Desde Agencia Prodereg buscamos 2 promotores/ as de ventas para una campaña de Navidad de una conocida marca de papelería y regalo, en tiendas de grandes cadenas de Málaga y Marbel",
+      "description": "Desde Agencia Prodereg buscamos 2 promotores/ as de ventas para una campaña de Navidad de una conocida marca de papelería y regalo, en tiendas de grandes cadenas de Málaga y Marbella 🎄 📍 Zona de trabajo: Málaga capital y Marbella. Una persona por centro. Fechas y horario...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-1130156048523864445",
+      "checkedAt": "2026-12-20",
+      "updated": "2026-12-14",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -306,30 +284,8 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-2245463939305539895",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-16",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-8859799685717392630",
-      "title": "Vendedor/A 16 - 30 Horas Málaga Campaña Verano (Temporal)",
-      "company": "Mango",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "En Mango inspiramos y unimos mediante nuestra pasión por el estilo y la cultura. Estamos en más de 115 países y nuestra presencia online se extiende a más de 110 países. Nuestro eq",
-      "description": "En Mango inspiramos y unimos mediante nuestra pasión por el estilo y la cultura. Estamos en más de 115 países y nuestra presencia online se extiende a más de 110 países. Nuestro equipo está formado por personas de 112 nacionalidades y en un 78% por mujeres. En nuestro ...",
-      "sourceType": "Temporal",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/8859799685717392630",
-      "checkedAt": "2026-12-19",
-      "updated": "2026-12-13",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -350,7 +306,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/1925621163722031511",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-18",
       "status": "Availability and shift date to confirm"
     },
@@ -372,8 +328,30 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-467266193619258766",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-17",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-https://es.jooble.org/desc/-8032868209280610829",
+      "title": "AYUDANTE DE CAMARERO/A HOTEL * #",
+      "company": "Not stated",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Hospitality",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...de los mismos al finalizar. • Colaborar en la preparación y montaje mesas para el servicio según el manual y los protocolos establecidos... ...de los mismos. • Colaborar en la p",
+      "description": "...de los mismos al finalizar. • Colaborar en la preparación y montaje mesas para el servicio según el manual y los protocolos establecidos... ...de los mismos. • Colaborar en la preparación y montaje de eventos especiales, en coordinación con el responsable. • Dispensar...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/desc/-8032868209280610829",
+      "checkedAt": "2026-12-20",
+      "updated": "2026-12-19",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -394,7 +372,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8516234245340317326",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-15",
       "status": "Availability and shift date to confirm"
     },
@@ -416,29 +394,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4718380582711258528",
-      "checkedAt": "2026-12-19",
-      "updated": "2026-12-14",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--3816960614221181731",
-      "title": "PROMOTOR/A COMERCIAL CAMPAÑA NAVIDAD",
-      "company": "Agy Agency",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Buscamos promotores/ as comerciales con excelente capacidad de comunicación, actitud proactiva... ...orientación a ventas para participar en una campaña de Navidad de una recono",
-      "description": "...Buscamos promotores/ as comerciales con excelente capacidad de comunicación, actitud proactiva... ...orientación a ventas para participar en una campaña de Navidad de una reconocida marca... ...y fin de semana 10 a 15) Campaña de 9 días durante diciembre. Remuneración: a concretar...",
-      "sourceType": "Parcial",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-3816960614221181731",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-14",
       "status": "Availability and shift date to confirm"
     },
@@ -460,8 +416,30 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-1555764065571056489",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-16",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--5390010157788651784",
+      "title": "PROMOTOR/A COMERCIAL CAMPAÑA NAVIDAD",
+      "company": "Agy Agency",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "15 €/hora",
+      "summary": "...Buscamos promotores/ as comerciales con excelente capacidad de comunicación, actitud proactiva... ...orientación a ventas para participar en una campaña de Navidad de una recono",
+      "description": "...Buscamos promotores/ as comerciales con excelente capacidad de comunicación, actitud proactiva... ...orientación a ventas para participar en una campaña de Navidad de una reconocida marca... ...y fin de semana 10 a 15) Campaña de 9 días durante diciembre. Remuneración: a concretar...",
+      "sourceType": "Parcial",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-5390010157788651784",
+      "checkedAt": "2026-12-20",
+      "updated": "2026-12-14",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -482,30 +460,8 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5908107706627571851",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-14",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-2804394648677031897",
-      "title": "Vendedor/A - Campaña De Verano",
-      "company": "Springfield Ofertas Tienda",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "¡Únete al equipo de nuestra marca SPRINGFIELD - C.C La Cañada (Marbella, Málaga) durante la campaña de VERANO y forma parte del día a día de tienda en uno de los momentos clave del",
-      "description": "¡Únete al equipo de nuestra marca SPRINGFIELD - C.C La Cañada (Marbella, Málaga) durante la campaña de VERANO y forma parte del día a día de tienda en uno de los momentos clave del año! Mantenimiento del orden y la imagen del punto de venta Colaborar con el equipo para...",
-      "sourceType": "Completa",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/2804394648677031897",
-      "checkedAt": "2026-12-19",
-      "updated": "2026-12-13",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -526,30 +482,8 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/3990307506398308046",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-16",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--3547654841860560349",
-      "title": "DEPENDIENTE/A MODA DEPORTIVA MARBELLA - REFUERZO",
-      "company": "Staff Global Group",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "12 €/hora",
-      "summary": "...de diciembre al 10 de enero. Salario: 9,90€ bruto/hora. Días y horarios: Diciembre 2026: Sábado 19: de 16:00 a 22:00.... ...trabajar con Staff Global Group? No solo formarás par",
-      "description": "...de diciembre al 10 de enero. Salario: 9,90€ bruto/hora. Días y horarios: Diciembre 2026: Sábado 19: de 16:00 a 22:00.... ...trabajar con Staff Global Group? No solo formarás parte de esta campaña, sino que tendrás la oportunidad de participar en futuros...",
-      "sourceType": "Parcial",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-3547654841860560349",
-      "checkedAt": "2026-12-19",
-      "updated": "2026-12-18",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -570,7 +504,7 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/8158095969999729347",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
@@ -592,7 +526,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3327374941041944408",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -614,30 +548,8 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-5528322860400288921",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-18",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-7634499767228178756",
-      "title": "Limpieza profunda tras obra en chalet de 150 m² con ventanas y armarios",
-      "company": "Cronoshare.com",
-      "cities": [
-        "Torremolinos"
-      ],
-      "location": "Torremolinos, Málaga",
-      "category": "Cleaning",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Casa (chalet o adosado) ~ Información adicional y servicios extra para el profesional Limpieza de ventanas, limpieza de armarios,... ...por el tipo de profesional? No tengo pref",
-      "description": "...Casa (chalet o adosado) ~ Información adicional y servicios extra para el profesional Limpieza de ventanas, limpieza de armarios,... ...por el tipo de profesional? No tengo preferencia ~¿Qué día o días de la semana necesitas el servicio? Todos los días de la semana...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/7634499767228178756",
-      "checkedAt": "2026-12-19",
-      "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -658,7 +570,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2808709705913074918",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "updated": "2026-12-14",
       "status": "Availability and shift date to confirm"
     }
