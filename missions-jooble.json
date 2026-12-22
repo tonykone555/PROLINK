@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sourceStatus": "Jooble API refresh completed",
   "jobs": [
     {
@@ -20,7 +20,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3321781661619145901",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -42,30 +42,8 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/143674636574696402",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "updated": "2026-12-17",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--5348649067488087624",
-      "title": "CAMARERO/A SALA EVENTOS (H/M/D) HOTEL ILUNION MÁLAGA",
-      "company": "Job&Talent",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Hospitality",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "de 1700 a 1800 €/mensuales",
-      "summary": "...CAMARERO/A SALA EVENTOS (H/M/D) HOTEL ILUNION MÁLAGA - Málaga En Clara, estamos seleccionando... ...inmediata y para trabajar en eventos puntuales de lunes a domingo. Experienci",
-      "description": "...CAMARERO/A SALA EVENTOS (H/M/D) HOTEL ILUNION MÁLAGA - Málaga En Clara, estamos seleccionando... ...inmediata y para trabajar en eventos puntuales de lunes a domingo. Experiencia... ...vinos, licores y cafés. Realización del montaje y mise en place de la sala para banquetes...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-5348649067488087624",
-      "checkedAt": "2026-12-21",
-      "updated": "2026-12-15",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -86,12 +64,12 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7357026781539580055",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--2245463939305539895",
+      "id": "jooble--2366691653766709048",
       "title": "Promotores Málaga 7 de enero 2027",
       "company": "Tecout",
       "cities": [
@@ -107,52 +85,8 @@
       "description": "¡Hola! ¿Estás listo para un plan diferente y divertidísimo? ¡Te estamos buscando a ti! En Tecout necesitamos incorporar a 2 personas con muchas ganas de pasarlo bien para una acción promocional única en MÁLAGA. ¿Cuándo es el evento? El próximo 7 de enero. ¡Empezamos el...",
       "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-2245463939305539895",
-      "checkedAt": "2026-12-21",
-      "updated": "2026-12-16",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-1925621163722031511",
-      "title": "Groups & Events Manager - Gran Melia Don Pepe",
-      "company": "Meliá Hotels International",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...promoviendo un estilo de vida activo y saludable. Como Groups & Events Manager tendrás la oportunidad de formar parte de la nueva... ...de reposicionamiento, liderando la estrat",
-      "description": "...promoviendo un estilo de vida activo y saludable. Como Groups & Events Manager tendrás la oportunidad de formar parte de la nueva... ...de reposicionamiento, liderando la estrategia de grupos y eventos en un entorno renovado que elevará la experiencia de nuestros huéspedes...",
-      "sourceType": "Completa",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/1925621163722031511",
-      "checkedAt": "2026-12-21",
-      "updated": "2026-12-18",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--2282797585618326779",
-      "title": "Personal de Mantenimiento Marbella",
-      "company": "El Corte Inglés",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...cumpliendo y respetando las normas de seguridad y prevención en el trabajo. Requisitos: \\- Formación profesional y/o experiencia en montaje y mantenimiento de instalaciones. \\- ",
-      "description": "...cumpliendo y respetando las normas de seguridad y prevención en el trabajo. Requisitos: \\- Formación profesional y/o experiencia en montaje y mantenimiento de instalaciones. \\- Vocación de servicio. \\- Contrato de temporal de sustitución. \\- Jornada completa. \\- Turnos...",
-      "sourceType": "Completa",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-2282797585618326779",
-      "checkedAt": "2026-12-21",
+      "url": "https://es.jooble.org/jdp/-2366691653766709048",
+      "checkedAt": "2026-12-22",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -174,34 +108,34 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/desc/-8032868209280610829",
-      "checkedAt": "2026-12-21",
-      "updated": "2026-12-21",
+      "checkedAt": "2026-12-22",
+      "updated": "2026-12-22",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--8516234245340317326",
-      "title": "PROMOTOR/A ANIMADOR/A PARA MARCA DE CHOCOLATES PREMIUM MARBELLA 19/12",
-      "company": "Staff Global Group",
+      "id": "jooble-https://es.jooble.org/desc/-7790433128594059322",
+      "title": "AYUDANTE DE RELACIONES PÚBLICAS HOTEL * #",
+      "company": "Not stated",
       "cities": [
         "Marbella"
       ],
       "location": "Marbella, Málaga",
-      "category": "Promotion",
+      "category": "Hospitality",
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "9.47 €/hora",
-      "summary": "...escribir mensajes/cartas a Papá Noel, y Realizar entregas puntuales de MUESTRAS DE PRODUCTO. Se requiere: Experiencia en atención... ...contar con las mejores personas para próx",
-      "description": "...escribir mensajes/cartas a Papá Noel, y Realizar entregas puntuales de MUESTRAS DE PRODUCTO. Se requiere: Experiencia en atención... ...contar con las mejores personas para próximas campañas y eventos. ¡Trabaja con nosotros hoy y abre la puerta a nuevas oportunidades...",
-      "sourceType": "Parcial",
+      "pay": "Not stated",
+      "summary": "...cabo en el Hotel, cuidando la decoración, el servicio prestado, montaje y atención de las necesidades que pueda tener el cliente.... ...- en Información y Comercialización Turís",
+      "description": "...cabo en el Hotel, cuidando la decoración, el servicio prestado, montaje y atención de las necesidades que pueda tener el cliente.... ...- en Información y Comercialización Turística, Organización de Eventos, Turismo y/o similar. Conocimientos Informática ~ Software...",
+      "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-8516234245340317326",
-      "checkedAt": "2026-12-21",
-      "updated": "2026-12-15",
+      "url": "https://es.jooble.org/desc/-7790433128594059322",
+      "checkedAt": "2026-12-22",
+      "updated": "2026-12-21",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--1555764065571056489",
+      "id": "jooble--264367732467051921",
       "title": "PROMOTOR/A PARA CAMPAÑA DE BATERIAS E MARBELLA",
       "company": "SIGLO XXI AZAFATAS",
       "cities": [
@@ -217,30 +151,8 @@
       "description": "Desde SIGLO21 buscamos un/a promotor/ a dinámico/a y con buena actitud para formar parte de... ...2026. 🕔 Horario: De 17:00 a 21:00 h (ambos días) . 💰 Salario: 72 € brutos por los dos... ...ambas fechas y te interesa formar parte de la campaña, ¡queremos conocerte! ¡Te esperamos! 🔋",
       "sourceType": "Parcial",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-1555764065571056489",
-      "checkedAt": "2026-12-21",
-      "updated": "2026-12-16",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-3990307506398308046",
-      "title": "Animadores/as infantiles",
-      "company": "Deportae",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "¡BUSCAMOS ANIMADORES/AS INFANTILES PARA LA CAMPAÑA DE NAVIDAD! ¿Te apasiona trabajar con niños y disfrutas creando momentos divertidos y especiales? ¡Esta oportunidad es para ti! E",
-      "description": "¡BUSCAMOS ANIMADORES/AS INFANTILES PARA LA CAMPAÑA DE NAVIDAD! ¿Te apasiona trabajar con niños y disfrutas creando momentos divertidos y especiales? ¡Esta oportunidad es para ti! Estamos seleccionando animadores/as infantiles para formar parte de nuestro equipo durante...",
-      "sourceType": "Completa",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/3990307506398308046",
-      "checkedAt": "2026-12-21",
+      "url": "https://es.jooble.org/jdp/-264367732467051921",
+      "checkedAt": "2026-12-22",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -262,8 +174,30 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/8992775041327582939",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "updated": "2026-12-21",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--1210928202478701464",
+      "title": "Animadores/as infantiles",
+      "company": "Deportae",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "¡BUSCAMOS ANIMADORES/AS INFANTILES PARA LA CAMPAÑA DE NAVIDAD! ¿Te apasiona trabajar con niños y disfrutas creando momentos divertidos y especiales? ¡Esta oportunidad es para ti! E",
+      "description": "¡BUSCAMOS ANIMADORES/AS INFANTILES PARA LA CAMPAÑA DE NAVIDAD! ¿Te apasiona trabajar con niños y disfrutas creando momentos divertidos y especiales? ¡Esta oportunidad es para ti! Estamos seleccionando animadores/as infantiles para formar parte de nuestro equipo durante...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-1210928202478701464",
+      "checkedAt": "2026-12-22",
+      "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -284,30 +218,8 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/8158095969999729347",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "updated": "2026-12-17",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--4190819195761207359",
-      "title": "Mantenimiento polivalente - Autopista (H/M)",
-      "company": "Grupo Crit",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "de 24000 a 27000 €/año",
-      "summary": "Desde Grupo Crit buscamos personal para una posición de mantenimiento polivalente en zonas viales que se pueda incorporar a trabajar en una importante empresa estatal ubicada en Ma",
-      "description": "Desde Grupo Crit buscamos personal para una posición de mantenimiento polivalente en zonas viales que se pueda incorporar a trabajar en una importante empresa estatal ubicada en Marbella. Si tienes experiencia en mantenimiento de edificios o como técnico de mantenimiento...",
-      "sourceType": "Temporal",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-4190819195761207359",
-      "checkedAt": "2026-12-21",
-      "updated": "2026-12-15",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -328,7 +240,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3327374941041944408",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "updated": "2026-12-16",
       "status": "Availability and shift date to confirm"
     },
@@ -350,7 +262,7 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-5528322860400288921",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "updated": "2026-12-18",
       "status": "Availability and shift date to confirm"
     }
