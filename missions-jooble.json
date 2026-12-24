@@ -1,29 +1,7 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "sourceStatus": "Jooble API refresh completed",
   "jobs": [
-    {
-      "id": "jooble-143674636574696402",
-      "title": "AYUDANTES DE COCINA EXTRA PARA EVENTOS",
-      "company": "NUESTRO PORTAL DE EMPLEO",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Hospitality",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Ayudante de Cocina – Extras para Eventos Ubicación Málaga y provincia, según ubicación del evento. Tipo de contratación Trabajo por días / servicios extra , en función de las ne",
-      "description": "...Ayudante de Cocina – Extras para Eventos Ubicación Málaga y provincia, según ubicación del evento. Tipo de contratación Trabajo por días / servicios extra , en función de las necesidades de cada evento. Objetivo del puesto Buscamos incorporar...",
-      "sourceType": "Temporal",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/143674636574696402",
-      "checkedAt": "2026-12-23",
-      "updated": "2026-12-17",
-      "status": "Availability and shift date to confirm"
-    },
     {
       "id": "jooble-4007795064006588203",
       "title": "AYUDANTE DE COCINA | HOTEL 4* EN MÁLAGA",
@@ -42,7 +20,51 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4007795064006588203",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-23",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--4952282424641216434",
+      "title": "Ayudante de Camarero (a) - Málaga (Centro)",
+      "company": "Emplea Talento",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Hospitality",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "de 17094 a 18000 €/año",
+      "summary": "¿Buscas trabajo como camarero/ a en Fuengirola? ¡Esta puede ser tu oportunidad! Si te gusta el mundo de la hostelería, disfrutas del trato con el público y quieres desarrollar tu e",
+      "description": "¿Buscas trabajo como camarero/ a en Fuengirola? ¡Esta puede ser tu oportunidad! Si te gusta el mundo de la hostelería, disfrutas del trato con el público y quieres desarrollar tu experiencia profesional, ¡queremos conocerte! Estamos buscando un/a Camarero/a para incorporarse...",
+      "sourceType": "Temporal",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-4952282424641216434",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-18",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--326661119267671041",
+      "title": "Senior Event Manager | Málaga",
+      "company": "Standby",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Selección de Personal selecciona: Senior Event Manager. ¿A quién recomendarías que... ...hacer el seguimiento de las operaciones de montaje y desmontaje del evento asignado.... ",
+      "description": "...Selección de Personal selecciona: Senior Event Manager. ¿A quién recomendarías que... ...hacer el seguimiento de las operaciones de montaje y desmontaje del evento asignado.... ...Competencias: disponibilidad para viajar puntualmente. Idiomas: nivel muy alto de inglés (nivel...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-326661119267671041",
+      "checkedAt": "2026-12-24",
       "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
@@ -64,14 +86,14 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/8733191443659495612",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "updated": "2026-12-22",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-4047322453509795495",
-      "title": "Vendedor/A 20H The North Face - Málaga (Campaña Navidad)",
-      "company": "The North Face",
+      "id": "jooble-5857214672331359905",
+      "title": "EVENT MANAGER",
+      "company": "Lazambrahotel",
       "cities": [
         "Málaga"
       ],
@@ -81,13 +103,101 @@
       "dates": [],
       "hours": "Confirm with employer",
       "pay": "Not stated",
-      "summary": "...moda, consecución de objetivos comerciales, recepción de mercancía, gestión de almacén y visual. Ofrecemos contrato a plazo para la campaña de Navidad (23/11/2026 – 17/01/2027) ",
-      "description": "...moda, consecución de objetivos comerciales, recepción de mercancía, gestión de almacén y visual. Ofrecemos contrato a plazo para la campaña de Navidad (23/11/2026 – 17/01/2027) a 20h/semanales. What you need ~ Retail sales Job details Location: Málaga, Spain...",
-      "sourceType": "Completa",
+      "summary": "...un fuerte deseo de superación para unirse a nuestra gran familia. Actualmente, tenemos una vacante para el puesto de JEFE/A DE EVENTOS. Esta figuraes responsable de liderar la p",
+      "description": "...un fuerte deseo de superación para unirse a nuestra gran familia. Actualmente, tenemos una vacante para el puesto de JEFE/A DE EVENTOS. Esta figuraes responsable de liderar la planificación, coordinación y ejecución de todos los eventos del hotel, garantizando una...",
+      "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/4047322453509795495",
-      "checkedAt": "2026-12-23",
-      "updated": "2026-12-17",
+      "url": "https://es.jooble.org/jdp/5857214672331359905",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-22",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--2696156628281150681",
+      "title": "Jefe/a de Eventos: Lidera Experiencias Memorables",
+      "company": "Lazambrahotel",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Events",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordin",
+      "description": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordinación y ejecución de todos los actos del hotel, garantizando una experiencia excepcional para...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-2696156628281150681",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-22",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--7514005112711010083",
+      "title": "Senior Marketing Specialist",
+      "company": "HARPER & NEYER SL",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...punto de contacto con nuestros clientes. Organizar y coordinar las aperturas de nuevas tiendas, desde la planificación hasta el evento de inauguración. Planificar y ejecutar los",
+      "description": "...punto de contacto con nuestros clientes. Organizar y coordinar las aperturas de nuevas tiendas, desde la planificación hasta el evento de inauguración. Planificar y ejecutar los lanzamientos de colecciones y promociones, asegurando su impacto en el punto de venta...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-7514005112711010083",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-21",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-2360145594266544836",
+      "title": "Promotores/as reparto de flyers Malaga 21 noviembre",
+      "company": "ART I CULTURA",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "30 €/día",
+      "summary": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los cliente",
+      "description": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los clientes y dar visibilidad a una campaña promocional. Fecha: 21 de noviembre de 2026 Horario: De...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/2360145594266544836",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-23",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--4612238640928444684",
+      "title": "Promotor/a de Flyers — Acción Promocional en Tiendas (3h)",
+      "company": "Articultura",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "30 €/día",
+      "summary": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre",
+      "description": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre de 2026, de 10:30 a 13:30, con salario bruto de 30 € por acción. Se valorará experiencia...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-4612238640928444684",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -108,8 +218,52 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7455474025999572425",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "updated": "2026-12-20",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-3592147036181988884",
+      "title": "Promotor/a PAE Styling Capilar MALAGA 2-5 ene",
+      "company": "NEW LINE EVENTS",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "10 €/hora",
+      "summary": "...comercial para la promoción de herramientas y productos de styling capilar en el corner de una reconocida marca internacional para una campaña puntual. Funciones principales • A",
+      "description": "...comercial para la promoción de herramientas y productos de styling capilar en el corner de una reconocida marca internacional para una campaña puntual. Funciones principales • Atención y asesoramiento personalizado al cliente en punto de venta. • Presentación,...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/3592147036181988884",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-23",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--467266193619258766",
+      "title": "Paid Media Specialist",
+      "company": "Puente Romano Beach Resort",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Max y YouTube), Meta Ads (Facebook e Instagram) y TikTok Ads. Gestionar campañas orientadas a impulsar reservas en restaurantes, eventos, experiencias y promociones de temporada",
+      "description": "...Max y YouTube), Meta Ads (Facebook e Instagram) y TikTok Ads. Gestionar campañas orientadas a impulsar reservas en restaurantes, eventos, experiencias y promociones de temporada. Realizar el seguimiento diario de presupuestos, pujas, palabras clave, audiencias y...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-467266193619258766",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-22",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -130,8 +284,8 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/desc/-8032868209280610829",
-      "checkedAt": "2026-12-23",
-      "updated": "2026-12-23",
+      "checkedAt": "2026-12-24",
+      "updated": "2026-12-24",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -152,30 +306,8 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/desc/-7790433128594059322",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "updated": "2026-12-23",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-8158095969999729347",
-      "title": "Limpiador/a Oficina en Marbella | Lunes a Sábado (9:00-11:00 h)",
-      "company": "Faster Empleo",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "9.91 €/hora",
-      "summary": "...esta posición Contar con calzado antideslizante propio te dará seguridad desde el primer día. Traer tus propios zapatos o zuecos de limpieza antideslizantes te permitirá moverte",
-      "description": "...esta posición Contar con calzado antideslizante propio te dará seguridad desde el primer día. Traer tus propios zapatos o zuecos de limpieza antideslizantes te permitirá moverte con estabilidad y comodidad en zonas como baños, cocina o entradas, ganando confianza en cada...",
-      "sourceType": "Temporal",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/8158095969999729347",
-      "checkedAt": "2026-12-23",
-      "updated": "2026-12-17",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -196,7 +328,7 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4927059822870096099",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "updated": "2026-12-20",
       "status": "Availability and shift date to confirm"
     },
@@ -218,13 +350,13 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/3849086457663690236",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "updated": "2026-12-20",
       "status": "Availability and shift date to confirm"
     },
     {
       "id": "jooble--5528322860400288921",
-      "title": "Camarero (a) - Fuengirola",
+      "title": "Ayudante de Camarero (a) - Málaga (Centro)",
       "company": "Emplea Talento",
       "cities": [
         "Fuengirola"
@@ -240,7 +372,7 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-5528322860400288921",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "updated": "2026-12-18",
       "status": "Availability and shift date to confirm"
     }
