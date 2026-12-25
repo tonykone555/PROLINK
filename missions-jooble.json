@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "sourceStatus": "Jooble API refresh completed",
   "jobs": [
     {
@@ -20,30 +20,8 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4007795064006588203",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-23",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--4952282424641216434",
-      "title": "Ayudante de Camarero (a) - Málaga (Centro)",
-      "company": "Emplea Talento",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Hospitality",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "de 17094 a 18000 €/año",
-      "summary": "¿Buscas trabajo como camarero/ a en Fuengirola? ¡Esta puede ser tu oportunidad! Si te gusta el mundo de la hostelería, disfrutas del trato con el público y quieres desarrollar tu e",
-      "description": "¿Buscas trabajo como camarero/ a en Fuengirola? ¡Esta puede ser tu oportunidad! Si te gusta el mundo de la hostelería, disfrutas del trato con el público y quieres desarrollar tu experiencia profesional, ¡queremos conocerte! Estamos buscando un/a Camarero/a para incorporarse...",
-      "sourceType": "Temporal",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-4952282424641216434",
-      "checkedAt": "2026-12-24",
-      "updated": "2026-12-18",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -64,7 +42,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-326661119267671041",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
@@ -86,7 +64,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/8733191443659495612",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-22",
       "status": "Availability and shift date to confirm"
     },
@@ -108,29 +86,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5857214672331359905",
-      "checkedAt": "2026-12-24",
-      "updated": "2026-12-22",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--2696156628281150681",
-      "title": "Jefe/a de Eventos: Lidera Experiencias Memorables",
-      "company": "Lazambrahotel",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Events",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordin",
-      "description": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordinación y ejecución de todos los actos del hotel, garantizando una experiencia excepcional para...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-2696156628281150681",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-22",
       "status": "Availability and shift date to confirm"
     },
@@ -152,30 +108,30 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7514005112711010083",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-21",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-2360145594266544836",
-      "title": "Promotores/as reparto de flyers Malaga 21 noviembre",
-      "company": "ART I CULTURA",
+      "id": "jooble--2696156628281150681",
+      "title": "Jefe/a de Eventos: Lidera Experiencias Memorables",
+      "company": "Lazambrahotel",
       "cities": [
         "Málaga"
       ],
       "location": "Málaga",
-      "category": "Promotion",
+      "category": "Events",
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "30 €/día",
-      "summary": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los cliente",
-      "description": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los clientes y dar visibilidad a una campaña promocional. Fecha: 21 de noviembre de 2026 Horario: De...",
+      "pay": "Not stated",
+      "summary": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordin",
+      "description": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordinación y ejecución de todos los actos del hotel, garantizando una experiencia excepcional para...",
       "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/2360145594266544836",
-      "checkedAt": "2026-12-24",
-      "updated": "2026-12-23",
+      "url": "https://es.jooble.org/jdp/-2696156628281150681",
+      "checkedAt": "2026-12-25",
+      "updated": "2026-12-22",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -196,7 +152,29 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4612238640928444684",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
+      "updated": "2026-12-23",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-2360145594266544836",
+      "title": "Promotores/as reparto de flyers Malaga 21 noviembre",
+      "company": "ART I CULTURA",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "30 €/día",
+      "summary": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los cliente",
+      "description": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los clientes y dar visibilidad a una campaña promocional. Fecha: 21 de noviembre de 2026 Horario: De...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/2360145594266544836",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
@@ -218,7 +196,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7455474025999572425",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-20",
       "status": "Availability and shift date to confirm"
     },
@@ -240,7 +218,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/3592147036181988884",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
@@ -262,7 +240,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-467266193619258766",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-22",
       "status": "Availability and shift date to confirm"
     },
@@ -284,8 +262,8 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/desc/-8032868209280610829",
-      "checkedAt": "2026-12-24",
-      "updated": "2026-12-24",
+      "checkedAt": "2026-12-25",
+      "updated": "2026-12-25",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -306,8 +284,8 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/desc/-7790433128594059322",
-      "checkedAt": "2026-12-24",
-      "updated": "2026-12-23",
+      "checkedAt": "2026-12-25",
+      "updated": "2026-12-25",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -328,7 +306,7 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4927059822870096099",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-20",
       "status": "Availability and shift date to confirm"
     },
@@ -350,30 +328,30 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/3849086457663690236",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "updated": "2026-12-20",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--5528322860400288921",
-      "title": "Ayudante de Camarero (a) - Málaga (Centro)",
-      "company": "Emplea Talento",
+      "id": "jooble-2808709705913074918",
+      "title": "Ayuda en cuidado personal y estética",
+      "company": "Duduo",
       "cities": [
-        "Fuengirola"
+        "Estepona"
       ],
-      "location": "Fuengirola, Málaga",
-      "category": "Hospitality",
+      "location": "Estepona, Málaga",
+      "category": "Other",
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "de 17094 a 18000 €/año",
-      "summary": "¿Buscas trabajo como camarero/ a en Fuengirola? ¡Esta puede ser tu oportunidad! Si te gusta el mundo de la hostelería, disfrutas del trato con el público y quieres desarrollar tu e",
-      "description": "¿Buscas trabajo como camarero/ a en Fuengirola? ¡Esta puede ser tu oportunidad! Si te gusta el mundo de la hostelería, disfrutas del trato con el público y quieres desarrollar tu experiencia profesional, ¡queremos conocerte! Estamos buscando un/a Camarero/a para incorporarse...",
-      "sourceType": "Temporal",
+      "pay": "15 - 25 €/hora",
+      "summary": "Busco a alguien en Estepona que me ayude con el cuidado personal y la estética, especialmente en lo relacionado con el cuidado de la piel y el maquillaje. Soy una persona que neces",
+      "description": "Busco a alguien en Estepona que me ayude con el cuidado personal y la estética, especialmente en lo relacionado con el cuidado de la piel y el maquillaje. Soy una persona que necesita apoyo ocasional para eventos especiales y me gustaría que la persona tuviera experiencia...",
+      "sourceType": "Parcial",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-5528322860400288921",
-      "checkedAt": "2026-12-24",
-      "updated": "2026-12-18",
+      "url": "https://es.jooble.org/jdp/2808709705913074918",
+      "checkedAt": "2026-12-25",
+      "updated": "2026-12-25",
       "status": "Availability and shift date to confirm"
     }
   ]
