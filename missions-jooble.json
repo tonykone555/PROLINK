@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "sourceStatus": "Jooble API refresh completed",
   "jobs": [
+    {
+      "id": "jooble--7142589036551435041",
+      "title": "Envasadores/as de pan",
+      "company": "Doméstiko.com",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "9.55 €/hora",
+      "summary": "...y mantener la maquinaria y retirar aquellos productos que no cumplen los estándares de calidad. La jornada es por horas, con días sueltos o continuos, siempre de 8 horas reparti",
+      "description": "...y mantener la maquinaria y retirar aquellos productos que no cumplen los estándares de calidad. La jornada es por horas, con días sueltos o continuos, siempre de 8 horas repartidas de lunes a domingo, con especial necesidad los fines de semana. La contratación es por...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-7142589036551435041",
+      "checkedAt": "2026-12-27",
+      "updated": "2026-12-26",
+      "status": "Availability and shift date to confirm"
+    },
     {
       "id": "jooble-4007795064006588203",
       "title": "AYUDANTE DE COCINA | HOTEL 4* EN MÁLAGA",
@@ -20,7 +42,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4007795064006588203",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
@@ -42,7 +64,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-326661119267671041",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
@@ -64,7 +86,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/8733191443659495612",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "updated": "2026-12-22",
       "status": "Availability and shift date to confirm"
     },
@@ -86,8 +108,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5857214672331359905",
-      "checkedAt": "2026-12-26",
-      "updated": "2026-12-22",
+      "checkedAt": "2026-12-27",
+      "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -108,8 +130,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-2696156628281150681",
-      "checkedAt": "2026-12-26",
-      "updated": "2026-12-22",
+      "checkedAt": "2026-12-27",
+      "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -130,30 +152,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7514005112711010083",
-      "checkedAt": "2026-12-26",
-      "updated": "2026-12-21",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--4612238640928444684",
-      "title": "Promotor/a de Flyers — Acción Promocional en Tiendas (3h)",
-      "company": "Articultura",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "30 €/día",
-      "summary": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre",
-      "description": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre de 2026, de 10:30 a 13:30, con salario bruto de 30 € por acción. Se valorará experiencia...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-4612238640928444684",
-      "checkedAt": "2026-12-26",
-      "updated": "2026-12-23",
+      "checkedAt": "2026-12-27",
+      "updated": "2026-12-26",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -174,14 +174,14 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2360145594266544836",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--7455474025999572425",
-      "title": "Promotor/a Hipermercado 25,26 y 27 de Mayo en San",
-      "company": "Salesland",
+      "id": "jooble--4612238640928444684",
+      "title": "Promotor/a de Flyers — Acción Promocional en Tiendas (3h)",
+      "company": "Articultura",
       "cities": [
         "Málaga"
       ],
@@ -190,14 +190,14 @@
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...En Salesland, seleccionamos Promotores/ as, para trabajar en una acción dentro de importante y reconocido hipermercado ubicado en San... ...de Alcantara. en Salesland te ofrecem",
-      "description": "...En Salesland, seleccionamos Promotores/ as, para trabajar en una acción dentro de importante y reconocido hipermercado ubicado en San... ...de Alcantara. en Salesland te ofrecemos incorporarte a una campaña de 3 días con posibilidades de continuar una vez finalizada la acción....",
-      "sourceType": "Completa",
+      "pay": "30 €/día",
+      "summary": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre",
+      "description": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre de 2026, de 10:30 a 13:30, con salario bruto de 30 € por acción. Se valorará experiencia...",
+      "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-7455474025999572425",
-      "checkedAt": "2026-12-26",
-      "updated": "2026-12-20",
+      "url": "https://es.jooble.org/jdp/-4612238640928444684",
+      "checkedAt": "2026-12-27",
+      "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -218,7 +218,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/3592147036181988884",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
@@ -240,7 +240,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8176356461477274788",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "updated": "2026-12-25",
       "status": "Availability and shift date to confirm"
     },
@@ -262,7 +262,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-1036401638951651923",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "updated": "2026-12-25",
       "status": "Availability and shift date to confirm"
     },
@@ -284,8 +284,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-467266193619258766",
-      "checkedAt": "2026-12-26",
-      "updated": "2026-12-22",
+      "checkedAt": "2026-12-27",
+      "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -306,14 +306,36 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/desc/-8032868209280610829",
-      "checkedAt": "2026-12-26",
-      "updated": "2026-12-25",
+      "checkedAt": "2026-12-27",
+      "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--4927059822870096099",
-      "title": "Colaborador/a Tienda 24 H Temporal Marbella",
-      "company": "Aldi",
+      "id": "jooble-https://es.jooble.org/desc/-7790433128594059322",
+      "title": "AYUDANTE DE RELACIONES PÚBLICAS HOTEL * #",
+      "company": "Not stated",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Hospitality",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...cabo en el Hotel, cuidando la decoración, el servicio prestado, montaje y atención de las necesidades que pueda tener el cliente.... ...- en Información y Comercialización Turís",
+      "description": "...cabo en el Hotel, cuidando la decoración, el servicio prestado, montaje y atención de las necesidades que pueda tener el cliente.... ...- en Información y Comercialización Turística, Organización de Eventos, Turismo y/o similar. Conocimientos Informática ~ Software...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/desc/-7790433128594059322",
+      "checkedAt": "2026-12-27",
+      "updated": "2026-12-27",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--2102378652758001126",
+      "title": "Niñera externa temporal para enero en La Milla de Oro (Marbella)",
+      "company": "Doméstiko.com",
       "cities": [
         "Marbella"
       ],
@@ -322,36 +344,14 @@
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "Colaborador/a Tienda 24 H Temporal Marbella at Aldi. Buscamos profesionales como tú, que quieran crecer personal y profesionalmente junto a un equipo potente. What you'll do Buscam",
-      "description": "Colaborador/a Tienda 24 H Temporal Marbella at Aldi. Buscamos profesionales como tú, que quieran crecer personal y profesionalmente junto a un equipo potente. What you'll do Buscamos profesionales como tú, que quieran crecer personal y profesionalmente junto a un equipo...",
-      "sourceType": "Temporal",
+      "pay": "de 1800 a 2000 €/mensuales",
+      "summary": "...horario laboral, trabajando en habitaciones separadas para dar a la niñera y a la bebé su propio espacio. Mascotas: Sin mascotas. Días y horario: De lunes a viernes, de 09:00 a ",
+      "description": "...horario laboral, trabajando en habitaciones separadas para dar a la niñera y a la bebé su propio espacio. Mascotas: Sin mascotas. Días y horario: De lunes a viernes, de 09:00 a 17:00. Puesto a jornada completa, 40 horas semanales, durante un mes. Inicio: Enero de...",
+      "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-4927059822870096099",
-      "checkedAt": "2026-12-26",
-      "updated": "2026-12-20",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-3849086457663690236",
-      "title": "Beauty Consultant - Temporal",
-      "company": "Benefit Cosmetics",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "¿Eres una persona atrevida, creativa y apasionada? ¿Consideras que trabajar y divertirte deben ir de la mano? Si eres una persona dinámica con iniciativa, ¡ven a brillar con nosotr",
-      "description": "¿Eres una persona atrevida, creativa y apasionada? ¿Consideras que trabajar y divertirte deben ir de la mano? Si eres una persona dinámica con iniciativa, ¡ven a brillar con nosotros en los **Brow Bars de Benefit en Sevilla**! ✨ Como **Beauty Consultant**, estarás bajo ...",
-      "sourceType": "Temporal",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/3849086457663690236",
-      "checkedAt": "2026-12-26",
-      "updated": "2026-12-20",
+      "url": "https://es.jooble.org/jdp/-2102378652758001126",
+      "checkedAt": "2026-12-27",
+      "updated": "2026-12-26",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -372,7 +372,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2808709705913074918",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "updated": "2026-12-25",
       "status": "Availability and shift date to confirm"
     }
