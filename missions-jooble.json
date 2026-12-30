@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "sourceStatus": "Jooble API refresh completed",
   "jobs": [
     {
@@ -20,12 +20,12 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7142589036551435041",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-26",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--2229945932918789132",
+      "id": "jooble-5765504917773842906",
       "title": "Mozo/a Almacén - Días Sueltos - Noche",
       "company": "Grupo Crit",
       "cities": [
@@ -41,13 +41,35 @@
       "description": "...encontramos actualmente en búsqueda activa de mozos/as de almacén con experiência previa que tengan disponibilidad para trabajar días sueltos en turno de noche (22.00 a 06.00) Se realizarán contratos temporales según necesidades imprevistas y puntuales de las empresas....",
       "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-2229945932918789132",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/5765504917773842906",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-6921887184620572759",
+      "id": "jooble-8923425465950937099",
+      "title": "CAMARERA (H/M/X) EVENTO 6 DE ENERO EN HORARIO DE 12.30 18.00 HORAS",
+      "company": "Triangle Solutions",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Hospitality",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "de 18000 a 22000 €/año",
+      "summary": "...personas con las oportunidades que mejor se adaptan a sus habilidades y aspiraciones. Sobre el puesto ¿Tienes experiencia como Camarero (H/M/X) o te gustaría dar el salto a este",
+      "description": "...personas con las oportunidades que mejor se adaptan a sus habilidades y aspiraciones. Sobre el puesto ¿Tienes experiencia como Camarero (H/M/X) o te gustaría dar el salto a este sector? ¡Esta puede ser tu oportunidad! Estamos buscando a personas con ganas de...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/8923425465950937099",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-30",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--2214546556933343239",
       "title": "Camarero/a con Inglés Fines de Semana",
       "company": "Cisne Servicios",
       "cities": [
@@ -63,31 +85,9 @@
       "description": "...Grupo empresarial de restauración Malagueña con restaurantes ubicados en el centro de Málaga, busca personal para cubrir vacantes de camareros/ as de sala para cubrir refuerzos de fines de semana. Estar atento/a a la hostess que le avisará cuando un cliente acabe de llegar...",
       "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/6921887184620572759",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/-2214546556933343239",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-4007795064006588203",
-      "title": "AYUDANTE DE COCINA | HOTEL 4* EN MÁLAGA",
-      "company": "NUESTRO PORTAL DE EMPLEO",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Hospitality",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Contrato fijo discontinuo. Jornadas completas o parciales, entre semana y fines de semana. Posibilidad de realizar servicios extras en función de las necesidades del hotel. Opor",
-      "description": "...Contrato fijo discontinuo. Jornadas completas o parciales, entre semana y fines de semana. Posibilidad de realizar servicios extras en función de las necesidades del hotel. Oportunidad de adquirir experiencia y darte a conocer en un importante hotel de 5 estrellas...",
-      "sourceType": "Parcial",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/4007795064006588203",
-      "checkedAt": "2026-12-29",
-      "updated": "2026-12-23",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -108,7 +108,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-326661119267671041",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
@@ -130,29 +130,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5857214672331359905",
-      "checkedAt": "2026-12-29",
-      "updated": "2026-12-27",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--2696156628281150681",
-      "title": "Jefe/a de Eventos: Lidera Experiencias Memorables",
-      "company": "Lazambrahotel",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Events",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordin",
-      "description": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordinación y ejecución de todos los actos del hotel, garantizando una experiencia excepcional para...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-2696156628281150681",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -174,8 +152,52 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7514005112711010083",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-26",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--2696156628281150681",
+      "title": "Jefe/a de Eventos: Lidera Experiencias Memorables",
+      "company": "Lazambrahotel",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Events",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordin",
+      "description": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordinación y ejecución de todos los actos del hotel, garantizando una experiencia excepcional para...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-2696156628281150681",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-27",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--7406932839487241047",
+      "title": "Promotor de Belleza - Aeropuerto de Málaga (AGP)- Campaña...",
+      "company": "Globe Travel Retail Iberia",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "de 890 a 950 €/mensuales",
+      "summary": "...BEAUTY ADVISOR / PROMOTOR/ A DE BELLEZA – AEROPUERTO DE MÁLAGA ¿Te apasiona el mundo de la... ...el Aeropuerto de Málaga (AGP) durante una campaña temporal de dos meses (febrero",
+      "description": "...BEAUTY ADVISOR / PROMOTOR/ A DE BELLEZA – AEROPUERTO DE MÁLAGA ¿Te apasiona el mundo de la... ...el Aeropuerto de Málaga (AGP) durante una campaña temporal de dos meses (febrero y marzo).... ...Jornada parcial de 24 horas semanales . ~4 días de trabajo a la semana, con jornadas de 6...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-7406932839487241047",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -196,7 +218,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4612238640928444684",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
@@ -218,7 +240,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2360145594266544836",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
@@ -240,13 +262,35 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6379521497917039491",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-3592147036181988884",
-      "title": "Promotor/a PAE Styling Capilar MALAGA 2-5 ene",
+      "id": "jooble-6701521957785091906",
+      "title": "Promotor/a - Campaña Navidad - Málaga Centro",
+      "company": "La Casa de las Carcasas",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "? ¡Esta Navidad, haz que la magia cobre vida con Magic Snow! ❄️ ¿Te apasionan las ventas, disfrutas conectando con personas y tienes una energía que contagia? En La Casa de las Car",
+      "description": "? ¡Esta Navidad, haz que la magia cobre vida con Magic Snow! ❄️ ¿Te apasionan las ventas, disfrutas conectando con personas y tienes una energía que contagia? En La Casa de las Carcasas queremos hacer de esta Navidad una experiencia inolvidable. Job details Location...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/6701521957785091906",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-29",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-1313113929623690676",
+      "title": "URGE!PROMOTOR/A CAPTADOR/A MÁLAGA 30 DIC,4 Y 5 ENE",
       "company": "NEW LINE EVENTS",
       "cities": [
         "Málaga"
@@ -257,35 +301,35 @@
       "dates": [],
       "hours": "Confirm with employer",
       "pay": "10 €/hora",
-      "summary": "...comercial para la promoción de herramientas y productos de styling capilar en el corner de una reconocida marca internacional para una campaña puntual. Funciones principales • A",
-      "description": "...comercial para la promoción de herramientas y productos de styling capilar en el corner de una reconocida marca internacional para una campaña puntual. Funciones principales • Atención y asesoramiento personalizado al cliente en punto de venta. • Presentación,...",
+      "summary": "Descripción del puesto En New Line Events buscamos un/a promotor/ a de captación de clientes para una campaña en MÁLAGA. Tu misión será dar visibilidad a la acción... ...IMPRESCIND",
+      "description": "Descripción del puesto En New Line Events buscamos un/a promotor/ a de captación de clientes para una campaña en MÁLAGA. Tu misión será dar visibilidad a la acción... ...IMPRESCINDIBLE: Disponibilidad para trabajar los 4 días. Horario: de 10:00 a 13:00 Retribución: 10 €/hora...",
       "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/3592147036181988884",
-      "checkedAt": "2026-12-29",
-      "updated": "2026-12-23",
+      "url": "https://es.jooble.org/jdp/1313113929623690676",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-6151990746019451010",
-      "title": "Limpiador/a fines de semana",
-      "company": "Doméstiko.com",
+      "id": "jooble-3564119254347135918",
+      "title": "Promotor/a de bebidas premium (Aeropuerto de Málaga)-...",
+      "company": "Globe Travel Retail Iberia",
       "cities": [
         "Málaga"
       ],
       "location": "Málaga",
-      "category": "Other",
+      "category": "Promotion",
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
       "pay": "Not stated",
-      "summary": "En Málaga capital se necesita personal de limpieza para trabajar los fines de semana, con incorporación inmediata y posibilidad de estabilidad. El puesto implica limpieza y manteni",
-      "description": "En Málaga capital se necesita personal de limpieza para trabajar los fines de semana, con incorporación inmediata y posibilidad de estabilidad. El puesto implica limpieza y mantenimiento de instalaciones, cumplimiento de protocolos de calidad y seguridad, y trabajo en...",
+      "summary": "...BRAND AMBASSADOR / PROMOTOR/ A DE BEBIDAS PREMIUM – AEROPUERTO DE MÁLAGA ¿Te apasiona el mundo de las bebidas premium, los destilados... ...Premium para trabajar en el aeropuert",
+      "description": "...BRAND AMBASSADOR / PROMOTOR/ A DE BEBIDAS PREMIUM – AEROPUERTO DE MÁLAGA ¿Te apasiona el mundo de las bebidas premium, los destilados... ...Premium para trabajar en el aeropuerto de Málaga durante una campaña temporal de marzo a diciembre. Buscamos perfiles con experiencia...",
       "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/6151990746019451010",
-      "checkedAt": "2026-12-29",
-      "updated": "2026-12-28",
+      "url": "https://es.jooble.org/jdp/3564119254347135918",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -306,8 +350,74 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6797341392042325861",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-28",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-6151990746019451010",
+      "title": "Limpiador/a fines de semana",
+      "company": "Doméstiko.com",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "En Málaga capital se necesita personal de limpieza para trabajar los fines de semana, con incorporación inmediata y posibilidad de estabilidad. El puesto implica limpieza y manteni",
+      "description": "En Málaga capital se necesita personal de limpieza para trabajar los fines de semana, con incorporación inmediata y posibilidad de estabilidad. El puesto implica limpieza y mantenimiento de instalaciones, cumplimiento de protocolos de calidad y seguridad, y trabajo en...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/6151990746019451010",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-28",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--467266193619258766",
+      "title": "Paid Media Specialist",
+      "company": "Puente Romano Beach Resort",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Max y YouTube), Meta Ads (Facebook e Instagram) y TikTok Ads. Gestionar campañas orientadas a impulsar reservas en restaurantes, eventos, experiencias y promociones de temporada",
+      "description": "...Max y YouTube), Meta Ads (Facebook e Instagram) y TikTok Ads. Gestionar campañas orientadas a impulsar reservas en restaurantes, eventos, experiencias y promociones de temporada. Realizar el seguimiento diario de presupuestos, pujas, palabras clave, audiencias y...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-467266193619258766",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-27",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-https://es.jooble.org/desc/-8032868209280610829",
+      "title": "AYUDANTE DE CAMARERO/A HOTEL * #",
+      "company": "Not stated",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Hospitality",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...de los mismos al finalizar. • Colaborar en la preparación y montaje mesas para el servicio según el manual y los protocolos establecidos... ...de los mismos. • Colaborar en la p",
+      "description": "...de los mismos al finalizar. • Colaborar en la preparación y montaje mesas para el servicio según el manual y los protocolos establecidos... ...de los mismos. • Colaborar en la preparación y montaje de eventos especiales, en coordinación con el responsable. • Dispensar...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/desc/-8032868209280610829",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -328,7 +438,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8176356461477274788",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-25",
       "status": "Availability and shift date to confirm"
     },
@@ -350,30 +460,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-1036401638951651923",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-25",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--467266193619258766",
-      "title": "Paid Media Specialist",
-      "company": "Puente Romano Beach Resort",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Max y YouTube), Meta Ads (Facebook e Instagram) y TikTok Ads. Gestionar campañas orientadas a impulsar reservas en restaurantes, eventos, experiencias y promociones de temporada",
-      "description": "...Max y YouTube), Meta Ads (Facebook e Instagram) y TikTok Ads. Gestionar campañas orientadas a impulsar reservas en restaurantes, eventos, experiencias y promociones de temporada. Realizar el seguimiento diario de presupuestos, pujas, palabras clave, audiencias y...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-467266193619258766",
-      "checkedAt": "2026-12-29",
-      "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -394,12 +482,12 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-2102378652758001126",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-26",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-5410311434148012959",
+      "id": "jooble-2423363277394577844",
       "title": "Especialista: Jornada Completa, Parcial y Parcial con Contrato Temporal",
       "company": "Apple",
       "cities": [
@@ -415,35 +503,13 @@
       "description": "Understand and proactively stay up to date on Apple’s products, services, purchase options, and Product Zone sales processes. Demonstrate Apple’s values of inclusion and diversity in daily activities. What you'll do Maintain accuracy and follow guidance Perform ...",
       "sourceType": "Temporal",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/5410311434148012959",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/2423363277394577844",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--3354800084725261534",
-      "title": "Conserje de Comunidades - Mantenimiento y Atención",
-      "company": "Employer not named (KitEmpleo Spain Fresh)",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "Empresa de Trabajo Temporal busca un/a conserje para trabajar en diferentes comunidades de propietarios en Marbella. La persona seleccionada realizará tareas de vigilancia y contro",
-      "description": "Empresa de Trabajo Temporal busca un/a conserje para trabajar en diferentes comunidades de propietarios en Marbella. La persona seleccionada realizará tareas de vigilancia y control de acceso, gestionará las llaves y atenderá a visitantes y personal. Se requiere experiencia...",
-      "sourceType": "Completa",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-3354800084725261534",
-      "checkedAt": "2026-12-29",
-      "updated": "2026-12-27",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--3920522836835792129",
+      "id": "jooble-8844230193858782537",
       "title": "Especialista de Tienda para Marbella - 30 Horas Semanales (Temporal)",
       "company": "Miscota",
       "cities": [
@@ -459,13 +525,35 @@
       "description": "¡Hola! ¿Te apasionan las mascotas y el mundo del retail? ¡Entonces esta oportunidad en Miscota es para ti! Estamos buscando un/a **Especialista de Tienda** para unirse a nuestro equipo en Marbella y ayudarnos a crear experiências de compra geniales para nuestros clientes...",
       "sourceType": "Temporal",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-3920522836835792129",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/8844230193858782537",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-8286134860656803270",
+      "id": "jooble--4622678270166973978",
+      "title": "Conserje de Comunidades - Mantenimiento y Atención",
+      "company": "Employer not named (KitEmpleo Spain Fresh)",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "Empresa de Trabajo Temporal busca un/a conserje para trabajar en diferentes comunidades de propietarios en Marbella. La persona seleccionada realizará tareas de vigilancia y contro",
+      "description": "Empresa de Trabajo Temporal busca un/a conserje para trabajar en diferentes comunidades de propietarios en Marbella. La persona seleccionada realizará tareas de vigilancia y control de acceso, gestionará las llaves y atenderá a visitantes y personal. Se requiere experiencia...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-4622678270166973978",
+      "checkedAt": "2026-12-30",
+      "updated": "2026-12-27",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-2853712626556535516",
       "title": "Sales Advisor SWATCH - Puerto Banus (temporary)",
       "company": "Swatch Group",
       "cities": [
@@ -481,8 +569,8 @@
       "description": "Desde Swatch Group España, necesitamos incorporar a nuestro punto de venta en Puerto Banús a un vendedor/a a jornada completa para cubrir una baja por maternidad, asumiendo las siguientes funciones: Bienvenida y atención al cliente conforme a los protocolos de la Compañía...",
       "sourceType": "Temporal",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/8286134860656803270",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/2853712626556535516",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -504,12 +592,12 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4908780395066643444",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--8363172502453416294",
+      "id": "jooble--6515378194458480051",
       "title": "Production Event Member - Holanda",
       "company": "IC Europe",
       "cities": [
@@ -525,13 +613,13 @@
       "description": "...Como Production Event Member te encargarás de apoyar en la construcción de stands ,carpas, moquetas, gradas y andamios para eventos. Se trata principalmente de actividades sencillas, rutinarias y de preparación, tales como: Job details Location: Fuengirola, Spain...",
       "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-8363172502453416294",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/-6515378194458480051",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-5290179566113954352",
+      "id": "jooble-6172518616222998079",
       "title": "Recepcionista para jornada completa - sin experiencia en Torremolinos",
       "company": "Employer not named (KitEmpleo Spain Fresh)",
       "cities": [
@@ -547,13 +635,13 @@
       "description": "En Empresa de Trabajo Temporal Nacional, estamos buscando un/a Recepcionista para incorporarse a nuestro equipo en el turno de jornada completa. Si tienes una sobresaliente atención al cliente, eres organizado/a y tienes experiencia en recepción, ¡queremos conocerte! What...",
       "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/5290179566113954352",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/6172518616222998079",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-799216247771746919",
+      "id": "jooble-7973107877382089444",
       "title": "Auxiliar de Atención y Control de Instalaciones - Tardes",
       "company": "Employer not named (KitEmpleo Spain Fresh)",
       "cities": [
@@ -569,13 +657,13 @@
       "description": "Empresa Confidencial selecciona un/a auxiliar de servicios para incorporación inmediata en Torremolinos. La persona contratada controlará accesos, supervisará entradas y salidas, atenderá a usuarios, visitas y clientes, y comprobará el funcionamiento de las instalaciones...",
       "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/799216247771746919",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/7973107877382089444",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--628261908759866868",
+      "id": "jooble--862339495956932575",
       "title": "Auxiliar de servicios turno de tarde en Torremolinos",
       "company": "Employer not named (KitEmpleo Spain Fresh)",
       "cities": [
@@ -591,13 +679,13 @@
       "description": "Seleccionamos auxiliar de servicios para incorporación inmediata en turno de tarde. Buscamos a una persona seria, responsable y con actitud colaborativa. El puesto se desarrolla en Torremolinos. Control de accesos y supervisión de entradas y salidas. Atención a usuarios...",
       "sourceType": "Completa",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-628261908759866868",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/-862339495956932575",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-2317546678873188995",
+      "id": "jooble--3107905664242183871",
       "title": "Buscamos ayudante de cocina para cocina de temporada turno de tarde Benalmadena",
       "company": "Employer not named (KitEmpleo Spain Fresh)",
       "cities": [
@@ -613,8 +701,8 @@
       "description": "¿Te apasiona la cocina y buscas un empleo en el sector de la cocina de temporada? Esta es tu oportunidad para unirte a nuestro equipo en Benalmadena. Trabaja con productos frescos y naturales, aprende y crece en un ambiente cualificado y dinámico. Apoyo en la preparación...",
       "sourceType": "Temporal",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/2317546678873188995",
-      "checkedAt": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/-3107905664242183871",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -636,7 +724,7 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7779421343291610394",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
@@ -658,7 +746,7 @@
       "sourceType": "Parcial",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2808709705913074918",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     }
