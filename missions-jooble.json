@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "sourceStatus": "Jooble API refresh completed",
   "jobs": [
     {
@@ -20,7 +20,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/7071062834404927562",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -42,7 +42,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4276874836479743363",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -64,7 +64,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-1614123455124668332",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -86,8 +86,30 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7142589036551435041",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-26",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-5765504917773842906",
+      "title": "Mozo/a Almacén - Días Sueltos - Noche",
+      "company": "Grupo Crit",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Logistics",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...encontramos actualmente en búsqueda activa de mozos/as de almacén con experiência previa que tengan disponibilidad para trabajar días sueltos en turno de noche (22.00 a 06.00) S",
+      "description": "...encontramos actualmente en búsqueda activa de mozos/as de almacén con experiência previa que tengan disponibilidad para trabajar días sueltos en turno de noche (22.00 a 06.00) Se realizarán contratos temporales según necesidades imprevistas y puntuales de las empresas....",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/5765504917773842906",
+      "checkedAt": "2027-01-01",
+      "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -108,8 +130,30 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-326661119267671041",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-28",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-2521543036801361430",
+      "title": "Especialista en social media y comunicación",
+      "company": "Agenciascolocacion",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Media Al día en tendencias de marketing, IA, diseño y redes sociales Disponibilidad para aparecer en contenidos y asistir a eventos puntuales Pasión y curiosidad. Si te gustan l",
+      "description": "...Media Al día en tendencias de marketing, IA, diseño y redes sociales Disponibilidad para aparecer en contenidos y asistir a eventos puntuales Pasión y curiosidad. Si te gustan las motos y las bicicletas también será un plus. Condiciones: Contrato indefinido...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/2521543036801361430",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -130,8 +174,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5857214672331359905",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -152,30 +196,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3690009560353783566",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-30",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--7514005112711010083",
-      "title": "Senior Marketing Specialist",
-      "company": "HARPER & NEYER SL",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...punto de contacto con nuestros clientes. Organizar y coordinar las aperturas de nuevas tiendas, desde la planificación hasta el evento de inauguración. Planificar y ejecutar los",
-      "description": "...punto de contacto con nuestros clientes. Organizar y coordinar las aperturas de nuevas tiendas, desde la planificación hasta el evento de inauguración. Planificar y ejecutar los lanzamientos de colecciones y promociones, asegurando su impacto en el punto de venta...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-7514005112711010083",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-31",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -196,30 +218,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-2696156628281150681",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--4899851101601432426",
-      "title": "Promotor/a de Marca — Promoción de Vermut en Málaga",
-      "company": "Temporing",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "10 €/hora",
-      "summary": "...en promoción, informando y acercando el producto a los clientes, cuidando la imagen de la marca. Horarios de 12-16h en fechas puntuales (inicia este sábado 28/11). Salario de 10",
-      "description": "...en promoción, informando y acercando el producto a los clientes, cuidando la imagen de la marca. Horarios de 12-16h en fechas puntuales (inicia este sábado 28/11). Salario de 10€ brutos/hora y ayuda al kilometraje. Posibilidad de continuidad en futuras campañas. #J...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-4899851101601432426",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-29",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -240,7 +240,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-9212576030897835272",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -262,7 +262,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2122913773288317999",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -284,7 +284,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8451818151814089768",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -306,30 +306,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/1601704885636299326",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-31",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--4612238640928444684",
-      "title": "Promotor/a de Flyers — Acción Promocional en Tiendas (3h)",
-      "company": "Articultura",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "30 €/día",
-      "summary": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre",
-      "description": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre de 2026, de 10:30 a 13:30, con salario bruto de 30 € por acción. Se valorará experiencia...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-4612238640928444684",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -350,7 +328,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2360145594266544836",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
@@ -372,8 +350,30 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/3383009452753072716",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-31",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--4612238640928444684",
+      "title": "Promotor/a de Flyers — Acción Promocional en Tiendas (3h)",
+      "company": "Articultura",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "30 €/día",
+      "summary": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre",
+      "description": "...AS Hospitality busca promotores/ as para repartir flyers en Málaga y promover una campaña promocional en diferentes comercios. Se requiere disponibilidad para el 21 de noviembre de 2026, de 10:30 a 13:30, con salario bruto de 30 € por acción. Se valorará experiencia...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-4612238640928444684",
+      "checkedAt": "2027-01-01",
+      "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -394,7 +394,29 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6701521957785091906",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
+      "updated": "2026-12-29",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-1313113929623690676",
+      "title": "URGE!PROMOTOR/A CAPTADOR/A MÁLAGA 30 DIC,4 Y 5 ENE",
+      "company": "NEW LINE EVENTS",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "10 €/hora",
+      "summary": "Descripción del puesto En New Line Events buscamos un/a promotor/ a de captación de clientes para una campaña en MÁLAGA. Tu misión será dar visibilidad a la acción... ...IMPRESCIND",
+      "description": "Descripción del puesto En New Line Events buscamos un/a promotor/ a de captación de clientes para una campaña en MÁLAGA. Tu misión será dar visibilidad a la acción... ...IMPRESCINDIBLE: Disponibilidad para trabajar los 4 días. Horario: de 10:00 a 13:00 Retribución: 10 €/hora...",
+      "sourceType": "Completa",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/1313113929623690676",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -416,30 +438,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8081229466960543231",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-29",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-5765504917773842906",
-      "title": "Mozo/a Almacén - Días Sueltos - Noche",
-      "company": "Grupo Crit",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Logistics",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...encontramos actualmente en búsqueda activa de mozos/as de almacén con experiência previa que tengan disponibilidad para trabajar días sueltos en turno de noche (22.00 a 06.00) S",
-      "description": "...encontramos actualmente en búsqueda activa de mozos/as de almacén con experiência previa que tengan disponibilidad para trabajar días sueltos en turno de noche (22.00 a 06.00) Se... ...mercancía en almacén Experiência previa en almacenes Conocimientos en gestión de almacén...",
-      "sourceType": "Completa",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/5765504917773842906",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -460,13 +460,35 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6434249298526463108",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--8502807988551000682",
-      "title": "Mozo /A De Limpieza Con Curso De Trabajos En Altura (Contrato Temporal)",
+      "id": "jooble--9221961154492366689",
+      "title": "Catering & Kitchen Assistant — Marbella (Temp)",
+      "company": "Systlabs",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "Temps, empresa líder en selección de personal para hostelería, busca Ayudantes de catering, cocina y office en Marbella. Se ofrecen contratos temporales para cubrir diversas posici",
+      "description": "Temps, empresa líder en selección de personal para hostelería, busca Ayudantes de catering, cocina y office en Marbella. Se ofrecen contratos temporales para cubrir diversas posiciones, con posibilidad de incorporarse a un equipo dinámico en la prestigiosa zona de Marbella...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-9221961154492366689",
+      "checkedAt": "2027-01-01",
+      "updated": "2026-12-30",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--1544738507159271248",
+      "title": "Mozo /a de Limpieza Marbella (Contrato Temporal)",
       "company": "Temps",
       "cities": [
         "Marbella"
@@ -478,12 +500,78 @@
       "hours": "Confirm with employer",
       "pay": "21806.75 €/año",
       "summary": "...supervisión y acompañamiento de personal técnico del centro. Condiciones Incorporación lo antes posible. Duración aproximada: 15 días laborables. Jornada de lunes a viernes en h",
-      "description": "...supervisión y acompañamiento de personal técnico del centro. Condiciones Incorporación lo antes posible. Duración aproximada: 15 días laborables. Jornada de lunes a viernes en horario de 08:00 a 16:0 horas. Salario: 21.806,75€ bruto anual #J-18808-Ljbffr...",
+      "description": "...supervisión y acompañamiento de personal técnico del centro. Condiciones Incorporación lo antes posible. Duración aproximada: 15 días laborables. Jornada de lunes a viernes en horario de 08:00 a 16:00 horas. Salario: 21.806,75€ bruto anual ( se valora plus si...",
       "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-8502807988551000682",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
+      "url": "https://es.jooble.org/jdp/-1544738507159271248",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--4032234936362083920",
+      "title": "Fontanero Hospitalario: Mantenimiento y Reparaciones (Temporal)",
+      "company": "Systlabs",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "TEMPS está buscando un fontanero para el Hospital Costa del Sol de Marbella. Tus funciones incluirán mantenimiento, inspección y reparación de sistemas de fontanería, con instalaci",
+      "description": "TEMPS está buscando un fontanero para el Hospital Costa del Sol de Marbella. Tus funciones incluirán mantenimiento, inspección y reparación de sistemas de fontanería, con instalación de tuberías y colocación de equipos sanitarios. Jornada de L-V, 7:00-15:00, en Marbella...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-4032234936362083920",
+      "checkedAt": "2027-01-01",
+      "updated": "2026-12-30",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble--2972400507327419264",
+      "title": "Mozo/a de Almacén: Gestión de Inventarios",
+      "company": "Veolia",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Logistics",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "Veolia Servicios LECAM en Marbella busca un/a Mozo/a de Almacén para recibir, clasificar y almacenar materiales, controlar existencias y actualizar registros, manteniendo orden y o",
+      "description": "Veolia Servicios LECAM en Marbella busca un/a Mozo/a de Almacén para recibir, clasificar y almacenar materiales, controlar existencias y actualizar registros, manteniendo orden y organización del almacén. Contrato temporal, jornada de lunes a viernes y salario según...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/-2972400507327419264",
+      "checkedAt": "2027-01-01",
+      "updated": "2026-12-28",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-1931469148703345008",
+      "title": "Especialista en social media y comunicación",
+      "company": "Agenciascolocacion",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Media Al día en tendencias de marketing, IA, diseño y redes sociales Disponibilidad para aparecer en contenidos y asistir a eventos puntuales Pasión y curiosidad. Si te gustan l",
+      "description": "...Media Al día en tendencias de marketing, IA, diseño y redes sociales Disponibilidad para aparecer en contenidos y asistir a eventos puntuales Pasión y curiosidad. Si te gustan las motos y las bicicletas también será un plus. Condiciones: Contrato indefinido...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/1931469148703345008",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -504,14 +592,14 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4455257450503278061",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
     {
       "id": "jooble-7998850276889939907",
       "title": "Ayudante de camarero/a",
-      "company": "Aehcos",
+      "company": "The Westin La Quinta Golf Resort & Spa Benahavis Marbella",
       "cities": [
         "Marbella"
       ],
@@ -526,14 +614,14 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/7998850276889939907",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-31",
       "status": "Availability and shift date to confirm"
     },
     {
       "id": "jooble-6603458203808044031",
       "title": "Luxury Hotel Experiences & Lifestyle Marketing Manager",
-      "company": "Grupo El Fuerte",
+      "company": "Hotel El Fuerte Marbella",
       "cities": [
         "Marbella"
       ],
@@ -548,29 +636,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6603458203808044031",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-30",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-1360247012475529778",
-      "title": "Cook",
-      "company": "Lucia Marbella",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Respetar los gramajes, reducir las mermas y aplicar las normas de higiene y trazabilidad Participar en los menús de fiestas y eventos, y ayudar a las demás partidas cuando haga ",
-      "description": "...Respetar los gramajes, reducir las mermas y aplicar las normas de higiene y trazabilidad Participar en los menús de fiestas y eventos, y ayudar a las demás partidas cuando haga falta Su perfil: Experiencia demostrable en cocina de restaurante de gran volumen...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/1360247012475529778",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -592,7 +658,29 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-5117673139982715428",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
+      "updated": "2026-12-30",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-1360247012475529778",
+      "title": "Cook",
+      "company": "Lucia Marbella",
+      "cities": [
+        "Marbella"
+      ],
+      "location": "Marbella, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Respetar los gramajes, reducir las mermas y aplicar las normas de higiene y trazabilidad Participar en los menús de fiestas y eventos, y ayudar a las demás partidas cuando haga ",
+      "description": "...Respetar los gramajes, reducir las mermas y aplicar las normas de higiene y trazabilidad Participar en los menús de fiestas y eventos, y ayudar a las demás partidas cuando haga falta Su perfil: Experiencia demostrable en cocina de restaurante de gran volumen...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/1360247012475529778",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -614,7 +702,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/8802465073276364600",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -636,8 +724,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-5439344005677934455",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -658,7 +746,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4969169223009707518",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
@@ -680,8 +768,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-467266193619258766",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -702,30 +790,30 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6429902996075135047",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble--4354577005184576070",
-      "title": "Limpieza Técnica en Sala Hospitalaria (Temporal)",
-      "company": "Temps",
+      "id": "jooble--8262374682974910973",
+      "title": "Sales Advisor 30H - Marbella - Contrato Temporal",
+      "company": "Smcp",
       "cities": [
         "Marbella"
       ],
       "location": "Marbella, Málaga",
-      "category": "Cleaning",
+      "category": "Other",
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "21806.75 €/año",
-      "summary": "...TEMPS está buscando un/a Mozo/a de Limpieza para salas técnicas en hospital ubicado en Andalucía. La persona adquirirá experiencia limpiando tuberías de climatización, paredes, ",
-      "description": "...TEMPS está buscando un/a Mozo/a de Limpieza para salas técnicas en hospital ubicado en Andalucía. La persona adquirirá experiencia limpiando tuberías de climatización, paredes, suelos, bandejas y equipos, con apoyo directo del personal técnico del centro. Horario de lunes...",
+      "pay": "Not stated",
+      "summary": "Sales advisor 30h - Marbella - contrato temporal Part-time Type of contract: CDI From the Grands Boulevards in Paris, Fursac creates a demanding vision of a thoughtful, open, Frenc",
+      "description": "Sales advisor 30h - Marbella - contrato temporal Part-time Type of contract: CDI From the Grands Boulevards in Paris, Fursac creates a demanding vision of a thoughtful, open, French wardrobe. Since 1973, the spirit has not changed: each of our garments must be...",
       "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-4354577005184576070",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
+      "url": "https://es.jooble.org/jdp/-8262374682974910973",
+      "checkedAt": "2027-01-01",
+      "updated": "2026-12-31",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -746,8 +834,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-624947079958451616",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -768,7 +856,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/884658744042474036",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -790,140 +878,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8775638995206115924",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--8958741150302754936",
-      "title": "Cajero/a - Reponedor/a 25h turno rotativo Marbella Elviria Temporal",
-      "company": "Lidl",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...mismos. Hacer una correcta reposición de la mercancía según el ordeny los criterios de presentación establecidos. Realizar la limpieza de la sala de ventas, dependencias y el en",
-      "description": "...mismos. Hacer una correcta reposición de la mercancía según el ordeny los criterios de presentación establecidos. Realizar la limpieza de la sala de ventas, dependencias y el entorno de la tienda. ¿Eres tú la persona que buscamos? Formación deEducación...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-8958741150302754936",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-30",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--2972400507327419264",
-      "title": "Mozo/a de Almacén: Gestión de Inventarios",
-      "company": "Veolia",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Logistics",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Veolia Servicios LECAM en Marbella busca un/a Mozo/a de Almacén para recibir, clasificar y almacenar materiales, controlar existencias y actualizar registros, manteniendo orden ",
-      "description": "...Veolia Servicios LECAM en Marbella busca un/a Mozo/a de Almacén para recibir, clasificar y almacenar materiales, controlar existencias y actualizar registros, manteniendo orden y organización del almacén. Contrato temporal, jornada de lunes a viernes y salario según...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-2972400507327419264",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-28",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--8262374682974910973",
-      "title": "Sales Advisor 30H - Marbella - Contrato Temporal",
-      "company": "Smcp",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "Sales advisor 30h - Marbella - contrato temporal Part-time Type of contract: CDI From the Grands Boulevards in Paris, Fursac creates a demanding vision of a thoughtful, open, Frenc",
-      "description": "Sales advisor 30h - Marbella - contrato temporal Part-time Type of contract: CDI From the Grands Boulevards in Paris, Fursac creates a demanding vision of a thoughtful, open, French wardrobe. Since 1973, the spirit has not changed: each of our garments must be...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-8262374682974910973",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-31",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--1036401638951651923",
-      "title": "Oficial de albañilería",
-      "company": "Doméstiko.com",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "1500 €/mensuales",
-      "summary": "...trabajo. Se busca una persona responsable, trabajadora, con iniciativa y capacidad para trabajar en equipo. Se ofrece contrato laboral temporal con una duración estimada de 90 d",
-      "description": "...trabajo. Se busca una persona responsable, trabajadora, con iniciativa y capacidad para trabajar en equipo. Se ofrece contrato laboral temporal con una duración estimada de 90 días, a jornada completa, con horario de 8:00 a 16:00 y un salario de 1.500 euros al mes.",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-1036401638951651923",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-25",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--8176356461477274788",
-      "title": "Fontanero ( piscinas)",
-      "company": "Doméstiko.com",
-      "cities": [
-        "Marbella"
-      ],
-      "location": "Marbella, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "1500 €/mensuales",
-      "summary": "...en fontanería, especialmente en instalaciones de piscinas, así como conocimientos de PVC y sistemas de filtración y depuración. Se ofrece contrato laboral temporal de 90 días, a",
-      "description": "...en fontanería, especialmente en instalaciones de piscinas, así como conocimientos de PVC y sistemas de filtración y depuración. Se ofrece contrato laboral temporal de 90 días, a jornada completa, con horario de 08:00 a 16:00 horas y un salario de 1.500 euros mensuales.",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-8176356461477274788",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-25",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-2087858708257123340",
-      "title": "OPERARIO/A DE CONTROL DE ACCESO - MUSEO CIUDAD DE FUENGIROLA.CAMPAÑA NAVIDAD",
-      "company": "Grupo Osga",
-      "cities": [
-        "Fuengirola"
-      ],
-      "location": "Fuengirola, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "OPERARIO/A DE CONTROL DE ACCESO – FUENGIROLA GRUPO OSGA estamos comprometidos con la diversidad, la inclusión y la igualdad de trato y de oportunidades, y estamos en contra de cual",
-      "description": "OPERARIO/A DE CONTROL DE ACCESO – FUENGIROLA GRUPO OSGA estamos comprometidos con la diversidad, la inclusión y la igualdad de trato y de oportunidades, y estamos en contra de cualquier tipo de discriminación.Apostamos cada día y en cada puesto de trabajo por la inclusión...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/2087858708257123340",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -944,8 +900,52 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4908780395066643444",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-28",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-2087858708257123340",
+      "title": "OPERARIO/A DE CONTROL DE ACCESO - MUSEO CIUDAD DE FUENGIROLA.CAMPAÑA NAVIDAD",
+      "company": "Grupo Osga",
+      "cities": [
+        "Fuengirola"
+      ],
+      "location": "Fuengirola, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "OPERARIO/A DE CONTROL DE ACCESO – FUENGIROLA GRUPO OSGA estamos comprometidos con la diversidad, la inclusión y la igualdad de trato y de oportunidades, y estamos en contra de cual",
+      "description": "OPERARIO/A DE CONTROL DE ACCESO – FUENGIROLA GRUPO OSGA estamos comprometidos con la diversidad, la inclusión y la igualdad de trato y de oportunidades, y estamos en contra de cualquier tipo de discriminación.Apostamos cada día y en cada puesto de trabajo por la inclusión...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/2087858708257123340",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-5217510196486306486",
+      "title": "Especialista en social media y comunicación",
+      "company": "Agenciascolocacion",
+      "cities": [
+        "Fuengirola"
+      ],
+      "location": "Fuengirola, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "...Media Al día en tendencias de marketing, IA, diseño y redes sociales Disponibilidad para aparecer en contenidos y asistir a eventos puntuales Pasión y curiosidad. Si te gustan l",
+      "description": "...Media Al día en tendencias de marketing, IA, diseño y redes sociales Disponibilidad para aparecer en contenidos y asistir a eventos puntuales Pasión y curiosidad. Si te gustan las motos y las bicicletas también será un plus. Condiciones: Contrato indefinido...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/5217510196486306486",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -966,7 +966,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6515378194458480051",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -988,7 +988,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/3713096928021065623",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
@@ -1010,7 +1010,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6172518616222998079",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -1032,7 +1032,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/7973107877382089444",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -1054,7 +1054,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-862339495956932575",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -1076,8 +1076,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4757525763211014263",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -1098,7 +1098,7 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3107905664242183871",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -1120,30 +1120,8 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7779421343291610394",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-28",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-6038168315041584030",
-      "title": "Electricista Hotel: Mantenimiento, Instalaciones y Urgencias",
-      "company": "Mobility Centro",
-      "cities": [
-        "Estepona"
-      ],
-      "location": "Estepona, Málaga",
-      "category": "Hospitality",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "Ikos Resorts busca Electricista para mantenimiento y soporte en sus hoteles de Estepona y Mallorca. La posición es temporal, con duración de 7 meses, entre marzo y noviembre, y req",
-      "description": "Ikos Resorts busca Electricista para mantenimiento y soporte en sus hoteles de Estepona y Mallorca. La posición es temporal, con duración de 7 meses, entre marzo y noviembre, y requiere experiencia en instalaciones eléctricas y reparaciones. Entre las tareas, realizar...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/6038168315041584030",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -1164,7 +1142,29 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6341023880258701214",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
+      "updated": "2026-12-29",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-6038168315041584030",
+      "title": "Electricista Hotel: Mantenimiento, Instalaciones y Urgencias",
+      "company": "Mobility Centro",
+      "cities": [
+        "Estepona"
+      ],
+      "location": "Estepona, Málaga",
+      "category": "Hospitality",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "Ikos Resorts busca Electricista para mantenimiento y soporte en sus hoteles de Estepona y Mallorca. La posición es temporal, con duración de 7 meses, entre marzo y noviembre, y req",
+      "description": "Ikos Resorts busca Electricista para mantenimiento y soporte en sus hoteles de Estepona y Mallorca. La posición es temporal, con duración de 7 meses, entre marzo y noviembre, y requiere experiencia en instalaciones eléctricas y reparaciones. Entre las tareas, realizar...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/6038168315041584030",
+      "checkedAt": "2027-01-01",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -1186,8 +1186,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6479055582573387269",
-      "checkedAt": "2026-12-31",
-      "updated": "2026-12-27",
+      "checkedAt": "2027-01-01",
+      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     }
   ]
