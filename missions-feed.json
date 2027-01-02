@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01",
-  "sourceStatus": "Randstad public directory and new original posting checked; older records retained with original verification dates where not rechecked. Eight expired or December-only records removed. Adecco candidates withheld because publication dates unavailable. SEPE access blocked; Jooble authorization unverified.",
+  "updatedAt": "2027-01-02",
+  "sourceStatus": "Randstad original indexed postings and Marbella directory checked; Adecco original Estepona posting rechecked. New Adecco candidates withheld because publication dates unavailable. Other records retain previous check dates. SEPE and Jooble not verified.",
   "jobs": [
     {
       "id": "randstad-3031156",
@@ -29,8 +29,8 @@
       "location": "Marbella",
       "category": "Promotion",
       "source": "Randstad",
-      "checkedAt": "2027-01-01",
-      "status": "Recruiter directory rechecked; remaining vacancies not confirmed",
+      "checkedAt": "2027-01-02",
+      "status": "Original recruiter posting indexed; remaining vacancies unconfirmed",
       "id": "randstad-3028522",
       "title": "Promotor/a productos de peluquería",
       "type": "Dated campaign / fijo-discontinuo",
@@ -60,8 +60,8 @@
       "summary": "Clinic room cleaning; duration unspecified; applications close 16 January.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camarera-pisos-marbella-3031705/",
-      "checkedAt": "2027-01-01",
-      "status": "Recruiter directory rechecked; remaining vacancies not confirmed"
+      "checkedAt": "2027-01-02",
+      "status": "Recruiter directory rechecked; remaining vacancies unconfirmed"
     },
     {
       "id": "randstad-3032626",
@@ -79,8 +79,8 @@
       "summary": "Temporary loading and warehouse cover; dates assigned by recruiter. Applications close 18 January.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-almacen-carga-y-descarga-dias-sueltos-3032626/",
-      "checkedAt": "2027-01-01",
-      "status": "Recruiter directory rechecked; remaining vacancies not confirmed"
+      "checkedAt": "2027-01-02",
+      "status": "Original recruiter posting indexed; remaining vacancies unconfirmed"
     },
     {
       "id": "adecco-7427b9d7967dcf78b11ff4f0a01a02fe",
@@ -98,8 +98,8 @@
       "summary": "Warehouse handling and order preparation; own vehicle and experience requested. Duration unspecified.",
       "source": "Adecco",
       "url": "https://www.adecco.com/es-es/ofertas-trabajo/mozo-a-logistico-a-estepona-estepona-malaga/7427b9d7967dcf78b11ff4f0a01a02fe",
-      "checkedAt": "2026-12-26",
-      "status": "Public recruiter posting or current directory checked; confirm remaining vacancies"
+      "checkedAt": "2027-01-02",
+      "status": "Original recruiter posting indexed; remaining vacancies unconfirmed"
     },
     {
       "id": "randstad-3031618",
@@ -174,8 +174,8 @@
       "summary": "Supermarket replenishment; three months of experience required. Applications close 18 January. Not a single-day assignment.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/reponedor-reponedora-marbella-3032576/",
-      "checkedAt": "2027-01-01",
-      "status": "Recruiter directory rechecked; remaining vacancies not confirmed"
+      "checkedAt": "2027-01-02",
+      "status": "Recruiter directory rechecked; remaining vacancies unconfirmed"
     },
     {
       "id": "randstad-3034390",
@@ -198,8 +198,8 @@
       "summary": "Beauty product promotion; sector experience requested. Four vacancies advertised on 29 December; remaining availability unconfirmed.",
       "source": "Randstad",
       "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumeria-cosmetica-marbella-del-02-01-2027-al-05-01-2027-3034390/",
-      "checkedAt": "2027-01-01",
-      "status": "Original posting checked; confirm remaining vacancies"
+      "checkedAt": "2027-01-02",
+      "status": "Recruiter directory rechecked; remaining vacancies unconfirmed"
     }
   ]
 }
