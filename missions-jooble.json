@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "sourceStatus": "Jooble API refresh completed",
   "jobs": [
     {
@@ -20,7 +20,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/7071062834404927562",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -42,7 +42,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4276874836479743363",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -64,30 +64,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-1614123455124668332",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-29",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--7142589036551435041",
-      "title": "Envasadores/as de pan",
-      "company": "Doméstiko.com",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "9.55 €/hora",
-      "summary": "...y mantener la maquinaria y retirar aquellos productos que no cumplen los estándares de calidad. La jornada es por horas, con días sueltos o continuos, siempre de 8 horas reparti",
-      "description": "...y mantener la maquinaria y retirar aquellos productos que no cumplen los estándares de calidad. La jornada es por horas, con días sueltos o continuos, siempre de 8 horas repartidas de lunes a domingo, con especial necesidad los fines de semana. La contratación es por...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-7142589036551435041",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-26",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -108,7 +86,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5765504917773842906",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -130,8 +108,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-326661119267671041",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-28",
+      "checkedAt": "2027-01-02",
+      "updated": "2027-01-02",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -152,7 +130,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2521543036801361430",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -174,7 +152,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5857214672331359905",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -196,30 +174,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3690009560353783566",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble--2696156628281150681",
-      "title": "Jefe/a de Eventos: Lidera Experiencias Memorables",
-      "company": "Lazambrahotel",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Events",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordin",
-      "description": "...Zambra Hotel 5* GL, situado en una colina entre dos campos de golf de 18 hoyos en la urbanización Mijas Golf, busca un/a Jefe/a de Eventos para dirigir la planificación, coordinación y ejecución de todos los actos del hotel, garantizando una experiencia excepcional para...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/-2696156628281150681",
-      "checkedAt": "2027-01-01",
-      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -240,7 +196,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-9212576030897835272",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -262,7 +218,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/2122913773288317999",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -284,7 +240,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8451818151814089768",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -306,51 +262,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/1601704885636299326",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-31",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-2360145594266544836",
-      "title": "Promotores/as reparto de flyers Malaga 21 noviembre",
-      "company": "ART I CULTURA",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "30 €/día",
-      "summary": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los cliente",
-      "description": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los clientes y dar visibilidad a una campaña promocional. Fecha: 21 de noviembre de 2026 Horario: De...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/2360145594266544836",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-28",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-3383009452753072716",
-      "title": "Promotor/a Perfumería Navidad 21, 22, 23 Diciembre",
-      "company": "SALESLAND",
-      "cities": [
-        "Málaga"
-      ],
-      "location": "Málaga",
-      "category": "Promotion",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "11 €/hora",
-      "summary": "...importantes del sector de PERFUMERÍA un equipo de promotores/ as para dar a conocer e incentivar la... ...productos y pack regalo durante la campaña de Navidad. Serás la imagen ",
-      "description": "...importantes del sector de PERFUMERÍA un equipo de promotores/ as para dar a conocer e incentivar la... ...productos y pack regalo durante la campaña de Navidad. Serás la imagen de la marca... ...mayor prestigio a nivel nacional varios días de DICIEMBRE: ~ DICIEMBRE: 21, 22 Y 23...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/3383009452753072716",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-31",
       "status": "Availability and shift date to confirm"
     },
@@ -372,8 +284,52 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4612238640928444684",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-28",
+      "checkedAt": "2027-01-02",
+      "updated": "2027-01-02",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-3383009452753072716",
+      "title": "Promotor/a Perfumería Navidad 21, 22, 23 Diciembre",
+      "company": "SALESLAND",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "11 €/hora",
+      "summary": "...importantes del sector de PERFUMERÍA un equipo de promotores/ as para dar a conocer e incentivar la... ...productos y pack regalo durante la campaña de Navidad. Serás la imagen ",
+      "description": "...importantes del sector de PERFUMERÍA un equipo de promotores/ as para dar a conocer e incentivar la... ...productos y pack regalo durante la campaña de Navidad. Serás la imagen de la marca... ...mayor prestigio a nivel nacional varios días de DICIEMBRE: ~ DICIEMBRE: 21, 22 Y 23...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/3383009452753072716",
+      "checkedAt": "2027-01-02",
+      "updated": "2026-12-31",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-2360145594266544836",
+      "title": "Promotores/as reparto de flyers Malaga 21 noviembre",
+      "company": "ART I CULTURA",
+      "cities": [
+        "Málaga"
+      ],
+      "location": "Málaga",
+      "category": "Promotion",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "30 €/día",
+      "summary": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los cliente",
+      "description": "... Promotores/ as reparto de flyers Malaga 21 noviembre Publicada 5 de Noviembre Desde AS Hospitality buscamos promotores/as para realizar... ...objetivo de informar a los clientes y dar visibilidad a una campaña promocional. Fecha: 21 de noviembre de 2026 Horario: De...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/2360145594266544836",
+      "checkedAt": "2027-01-02",
+      "updated": "2027-01-02",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -394,30 +350,30 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6701521957785091906",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-1313113929623690676",
-      "title": "URGE!PROMOTOR/A CAPTADOR/A MÁLAGA 30 DIC,4 Y 5 ENE",
-      "company": "NEW LINE EVENTS",
+      "id": "jooble--2896022607777770807",
+      "title": "ADMINISTRATIVO/A EN MÁLAGA",
+      "company": "Eiffage Energía Sistemas",
       "cities": [
         "Málaga"
       ],
       "location": "Málaga",
-      "category": "Promotion",
+      "category": "Other",
       "type": "Short-term lead · confirm duration",
       "dates": [],
       "hours": "Confirm with employer",
-      "pay": "10 €/hora",
-      "summary": "Descripción del puesto En New Line Events buscamos un/a promotor/ a de captación de clientes para una campaña en MÁLAGA. Tu misión será dar visibilidad a la acción... ...IMPRESCIND",
-      "description": "Descripción del puesto En New Line Events buscamos un/a promotor/ a de captación de clientes para una campaña en MÁLAGA. Tu misión será dar visibilidad a la acción... ...IMPRESCINDIBLE: Disponibilidad para trabajar los 4 días. Horario: de 10:00 a 13:00 Retribución: 10 €/hora...",
-      "sourceType": "Completa",
+      "pay": "Not stated",
+      "summary": "...horarios flexibles. Jornada intensiva los viernes del año y los meses de junio, julio, agosto y septiembre. Participación en las campañas TIM: posibilidad de adquirir participac",
+      "description": "...horarios flexibles. Jornada intensiva los viernes del año y los meses de junio, julio, agosto y septiembre. Participación en las campañas TIM: posibilidad de adquirir participaciones de Eiffage. Incorporación a empresa multinacional en continuo proceso de expansión...",
+      "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/1313113929623690676",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-29",
+      "url": "https://es.jooble.org/jdp/-2896022607777770807",
+      "checkedAt": "2027-01-02",
+      "updated": "2026-12-31",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -438,7 +394,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8081229466960543231",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -460,7 +416,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6434249298526463108",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -482,7 +438,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-9221961154492366689",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -504,7 +460,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-1544738507159271248",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -526,7 +482,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4032234936362083920",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -548,8 +504,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-2972400507327419264",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-28",
+      "checkedAt": "2027-01-02",
+      "updated": "2027-01-02",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -570,7 +526,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/1931469148703345008",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -592,7 +548,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4455257450503278061",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -614,7 +570,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/7998850276889939907",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-31",
       "status": "Availability and shift date to confirm"
     },
@@ -636,7 +592,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6603458203808044031",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -658,13 +614,13 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-5117673139982715428",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
     {
-      "id": "jooble-1360247012475529778",
-      "title": "Cook",
+      "id": "jooble--4606683243636473634",
+      "title": "Kitchen cook - Lucia Marbella - Summer Season 2027",
       "company": "Lucia Marbella",
       "cities": [
         "Marbella"
@@ -679,9 +635,9 @@
       "description": "...Respetar los gramajes, reducir las mermas y aplicar las normas de higiene y trazabilidad Participar en los menús de fiestas y eventos, y ayudar a las demás partidas cuando haga falta Su perfil: Experiencia demostrable en cocina de restaurante de gran volumen...",
       "sourceType": "",
       "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/1360247012475529778",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-30",
+      "url": "https://es.jooble.org/jdp/-4606683243636473634",
+      "checkedAt": "2027-01-02",
+      "updated": "2026-12-31",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -702,7 +658,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/8802465073276364600",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -724,7 +680,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-5439344005677934455",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -746,8 +702,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4969169223009707518",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-28",
+      "checkedAt": "2027-01-02",
+      "updated": "2027-01-02",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -768,7 +724,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-467266193619258766",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -790,7 +746,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6429902996075135047",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -812,7 +768,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8262374682974910973",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-31",
       "status": "Availability and shift date to confirm"
     },
@@ -834,7 +790,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-624947079958451616",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -856,7 +812,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/884658744042474036",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-30",
       "status": "Availability and shift date to confirm"
     },
@@ -878,7 +834,29 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-8775638995206115924",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
+      "updated": "2027-01-01",
+      "status": "Availability and shift date to confirm"
+    },
+    {
+      "id": "jooble-2087858708257123340",
+      "title": "OPERARIO/A DE CONTROL DE ACCESO - MUSEO CIUDAD DE FUENGIROLA.CAMPAÑA NAVIDAD",
+      "company": "Grupo Osga",
+      "cities": [
+        "Fuengirola"
+      ],
+      "location": "Fuengirola, Málaga",
+      "category": "Other",
+      "type": "Short-term lead · confirm duration",
+      "dates": [],
+      "hours": "Confirm with employer",
+      "pay": "Not stated",
+      "summary": "OPERARIO/A DE CONTROL DE ACCESO – FUENGIROLA GRUPO OSGA estamos comprometidos con la diversidad, la inclusión y la igualdad de trato y de oportunidades, y estamos en contra de cual",
+      "description": "OPERARIO/A DE CONTROL DE ACCESO – FUENGIROLA GRUPO OSGA estamos comprometidos con la diversidad, la inclusión y la igualdad de trato y de oportunidades, y estamos en contra de cualquier tipo de discriminación.Apostamos cada día y en cada puesto de trabajo por la inclusión...",
+      "sourceType": "",
+      "source": "Jooble",
+      "url": "https://es.jooble.org/jdp/2087858708257123340",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -900,30 +878,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-4908780395066643444",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-28",
-      "status": "Availability and shift date to confirm"
-    },
-    {
-      "id": "jooble-2087858708257123340",
-      "title": "OPERARIO/A DE CONTROL DE ACCESO - MUSEO CIUDAD DE FUENGIROLA.CAMPAÑA NAVIDAD",
-      "company": "Grupo Osga",
-      "cities": [
-        "Fuengirola"
-      ],
-      "location": "Fuengirola, Málaga",
-      "category": "Other",
-      "type": "Short-term lead · confirm duration",
-      "dates": [],
-      "hours": "Confirm with employer",
-      "pay": "Not stated",
-      "summary": "OPERARIO/A DE CONTROL DE ACCESO – FUENGIROLA GRUPO OSGA estamos comprometidos con la diversidad, la inclusión y la igualdad de trato y de oportunidades, y estamos en contra de cual",
-      "description": "OPERARIO/A DE CONTROL DE ACCESO – FUENGIROLA GRUPO OSGA estamos comprometidos con la diversidad, la inclusión y la igualdad de trato y de oportunidades, y estamos en contra de cualquier tipo de discriminación.Apostamos cada día y en cada puesto de trabajo por la inclusión...",
-      "sourceType": "",
-      "source": "Jooble",
-      "url": "https://es.jooble.org/jdp/2087858708257123340",
-      "checkedAt": "2027-01-01",
-      "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -944,7 +900,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/5217510196486306486",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -966,7 +922,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6515378194458480051",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -988,8 +944,8 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/3713096928021065623",
-      "checkedAt": "2027-01-01",
-      "updated": "2026-12-28",
+      "checkedAt": "2027-01-02",
+      "updated": "2027-01-02",
       "status": "Availability and shift date to confirm"
     },
     {
@@ -1010,7 +966,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6172518616222998079",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -1032,7 +988,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/7973107877382089444",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -1054,7 +1010,7 @@
       "sourceType": "Completa",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-862339495956932575",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -1076,7 +1032,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/4757525763211014263",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     },
@@ -1098,7 +1054,7 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-3107905664242183871",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-27",
       "status": "Availability and shift date to confirm"
     },
@@ -1120,7 +1076,7 @@
       "sourceType": "Temporal",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-7779421343291610394",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-28",
       "status": "Availability and shift date to confirm"
     },
@@ -1142,7 +1098,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6341023880258701214",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -1164,7 +1120,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/6038168315041584030",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2026-12-29",
       "status": "Availability and shift date to confirm"
     },
@@ -1186,7 +1142,7 @@
       "sourceType": "",
       "source": "Jooble",
       "url": "https://es.jooble.org/jdp/-6479055582573387269",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "updated": "2027-01-01",
       "status": "Availability and shift date to confirm"
     }
